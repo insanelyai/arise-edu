@@ -1,0 +1,64 @@
+{
+  "id": "quiz-1743019992772",
+  "title": "how",
+  "description": "Generated from Faizzz_SPCC_IAT-1 (1).pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What are the main features of system programs?",
+      "options": [
+        "Manage system resources and hardware",
+        "Run on top of system software",
+        "Requires low-level programming knowledge",
+        "Perform specific user tasks"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 2,
+      "question": "Which of the following best describes the purpose of a loader?",
+      "options": [
+        "To manage system resources and hardware",
+        "To load an executable file into memory for execution",
+        "To run on top of system software",
+        "To develop system software"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 3,
+      "question": "What is the order in which system programs are used?",
+      "options": [
+        "Editor, Compiler/Assembler, Linker, Loader, Debugger",
+        "Loader, Compiler/Assembler, Linker, Editor, Debugger",
+        "Editor, Linker, Compiler/Assembler, Loader, Debugger",
+        "Editor, Compiler/Assembler, Linker, Debugger, Loader"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 4,
+      "question": "Which of the following is a type of text editor that modifies text while reading from input and writing to output?",
+      "options": [
+        "Stream Editor",
+        "Line Editor",
+        "Screen Editor",
+        "Structure Editor"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 5,
+      "question": "What is the main difference between a single-pass assembler and a two-pass assembler?",
+      "options": [
+        "Single-pass assemblers process the source code in one scan, while two-pass assemblers scan the code twice. Single-pass assemblers handle forward references using techniques like backpatching, while two-pass assemblers create symbol tables.",
+        "Single-pass assemblers create symbol tables, while two-pass assemblers handle forward references using techniques like backpatching. Single-pass assemblers process the source code in two scans, while two-pass assemblers scan the code once.",
+        "Single-pass assemblers handle forward references using techniques like backpatching, while two-pass assemblers create symbol tables. Single-pass assemblers process the source code in one scan, while two-pass assemblers scan the code twice.",
+        "Two-pass assemblers process the source code in one scan, while single-pass assemblers scan the code twice. Two-pass assemblers handle forward references using techniques like backpatching, while single-pass assemblers create symbol tables."
+      ],
+      "correctAnswer": 2
+    }
+  ],
+  "createdAt": "2025-03-26T20:13:12.772Z",
+  "thumbnail": "https://picsum.photos/seed/1743019992772/400/300"
+}

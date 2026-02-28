@@ -1,0 +1,262 @@
+{
+  "id": "quiz-1744134706268",
+  "title": "gbn",
+  "description": "Generated from Science Textbook - Class VII - Chapter: Chapter 13: Motion and Time",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is motion according to the text?",
+      "options": [
+        "The position of an object",
+        "The change in position of an object with respect to time",
+        "The distance covered by an object",
+        "The speed of an object"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 2,
+      "question": "Which of these best describes speed?",
+      "options": [
+        "The distance covered",
+        "The time taken to cover a distance",
+        "The distance covered per unit time",
+        "The time taken per unit distance"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 3,
+      "question": "What is the relationship between motion, distance, and time?",
+      "options": [
+        "Motion is the product of distance and time",
+        "Motion is the division of distance by time",
+        "Motion is the change in position of an object with respect to time",
+        "Motion is the square root of distance over time"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 4,
+      "question": "Which of these is NOT a factor in motion?",
+      "options": [
+        "Position",
+        "Time",
+        "Mass",
+        "Change in position"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 5,
+      "question": "What is the formula for speed?",
+      "options": [
+        "Distance / Time",
+        "Distance x Time",
+        "Distance + Time",
+        "Distance - Time"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 6,
+      "question": "If a car covers 200 miles in 4 hours, what is its speed?",
+      "options": [
+        "50 mph",
+        "100 mph",
+        "150 mph",
+        "200 mph"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 7,
+      "question": "If a car increases its speed from 60 mph to 90 mph, what is its change in speed?",
+      "options": [
+        "15 mph",
+        "30 mph",
+        "45 mph",
+        "60 mph"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 8,
+      "question": "If a car travels 120 miles in 2 hours, and then 180 miles in 3 hours, what is its average speed?",
+      "options": [
+        "60 mph",
+        "72 mph",
+        "90 mph",
+        "100 mph"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 9,
+      "question": "If a car travels twice as fast as another car, and covers 480 miles in the same amount of time, how fast is the faster car traveling?",
+      "options": [
+        "160 mph",
+        "240 mph",
+        "320 mph",
+        "480 mph"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 10,
+      "question": "If a car travels 3 times faster than another car, and covers 900 miles in the same amount of time, how fast is the faster car traveling?",
+      "options": [
+        "300 mph",
+        "600 mph",
+        "900 mph",
+        "1200 mph"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 11,
+      "question": "If a car travels at a constant speed of 60 mph, how far does it travel in 10 hours?",
+      "options": [
+        "60 miles",
+        "360 miles",
+        "600 miles",
+        "1000 miles"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 12,
+      "question": "If a car travels at a constant speed of 120 mph, how far does it travel in 7.5 hours?",
+      "options": [
+        "600 miles",
+        "750 miles",
+        "900 miles",
+        "1200 miles"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 13,
+      "question": "If a car travels 200 miles in 2 hours, and then 300 miles in 3 hours, what is its average speed for the entire trip?",
+      "options": [
+        "100 mph",
+        "117 mph",
+        "133 mph",
+        "150 mph"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 14,
+      "question": "If a car travels at a constant speed of 60 mph for 2 hours, and then doubles its speed for another 2 hours, what is its average speed for the entire 4-hour trip?",
+      "options": [
+        "75 mph",
+        "80 mph",
+        "85 mph",
+        "90 mph"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 15,
+      "question": "If a car travels 300 miles in 3 hours, and then 450 miles in 5 hours, what is its average speed for the entire trip?",
+      "options": [
+        "90 mph",
+        "100 mph",
+        "110 mph",
+        "120 mph"
+      ],
+      "correctAnswer": 1
+    }
+  ],
+  "createdAt": "2025-04-08T17:51:46.268Z",
+  "thumbnail": "https://picsum.photos/seed/1744134706268/400/300",
+  "sourceType": "textbook",
+  "sourceFileName": "Science Textbook - Class VII",
+  "difficulty": "medium",
+  "progress": {
+    "user-1743065512995": [
+      {
+        "score": 33.33333333333333,
+        "date": "2025-04-12T03:51:53.053Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 6,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 7,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 8,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 9,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          },
+          {
+            "questionId": 10,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 11,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 12,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          },
+          {
+            "questionId": 13,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 14,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          },
+          {
+            "questionId": 15,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          }
+        ]
+      }
+    ]
+  }
+}

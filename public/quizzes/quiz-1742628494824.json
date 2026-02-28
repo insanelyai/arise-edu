@@ -1,0 +1,99 @@
+{
+  "id": "quiz-1742628494824",
+  "title": "MC exp",
+  "description": "Generated from karan mc.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the main unit of an Android application?",
+      "options": [
+        "Activity",
+        "View",
+        "ViewGroup",
+        "Layout"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 2,
+      "question": "Which of the following is NOT a type of Layout in Android development?",
+      "options": [
+        "Linear Layout",
+        "Absolute Layout",
+        "Table Layout",
+        "List Layout"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 3,
+      "question": "What is the superclass of ViewGroup and provides invisible container that hold other Views or ViewGroups?",
+      "options": [
+        "View",
+        "Layout",
+        "Activity",
+        "ViewGroup"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 4,
+      "question": "What is the base class for widgets, which are used to create interactive UI components like buttons, text fields, etc. in Android development?",
+      "options": [
+        "View",
+        "ViewGroup",
+        "Layout",
+        "Widget"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 5,
+      "question": "Which of the following permissions is required for accessing the device's GPS location information in Android development?",
+      "options": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "INTERNET",
+        "ACCESS_NETWORK_STATE"
+      ],
+      "correctAnswer": 1
+    }
+  ],
+  "createdAt": "2025-03-22T07:28:14.824Z",
+  "thumbnail": "https://picsum.photos/seed/1742628494824/400/300",
+  "progress": {
+    "user-1744386069040-tbmosvy": [
+      {
+        "score": 20,
+        "date": "2025-04-11T16:03:32.403Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 3,
+            "isCorrect": true
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          }
+        ]
+      }
+    ]
+  }
+}

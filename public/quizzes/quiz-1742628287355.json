@@ -1,0 +1,135 @@
+{
+  "id": "quiz-1742628287355",
+  "title": "spectrum",
+  "description": "Generated from 6.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the main focus of the management spectrum?",
+      "options": [
+        "People",
+        "Product",
+        "Process",
+        "Project"
+      ],
+      "correctAnswer": 3,
+      "difficulty": "easy"
+    },
+    {
+      "id": 2,
+      "question": "What is the purpose of the People Management Capability Maturity Model (PM-CMM)?",
+      "options": [
+        "To manage the project schedule",
+        "To attract, grow, motivate, deploy, and retain software engineering talent",
+        "To establish product objectives and scope",
+        "To provide a framework for software development tasks"
+      ],
+      "correctAnswer": 1,
+      "difficulty": "medium"
+    },
+    {
+      "id": 3,
+      "question": "What is a software process?",
+      "options": [
+        "A group of people involved in a project",
+        "The software being developed",
+        "The framework for a comprehensive software development plan",
+        "A set of common warnings for project failure"
+      ],
+      "correctAnswer": 2,
+      "difficulty": "medium"
+    },
+    {
+      "id": 4,
+      "question": "What is the role of a project manager in the management spectrum?",
+      "options": [
+        "To manage the product objectives and scope",
+        "To attract, grow, motivate, deploy, and retain software engineering talent",
+        "To establish a software process",
+        "To manage the total development process and avoid project failure"
+      ],
+      "correctAnswer": 3,
+      "difficulty": "hard"
+    },
+    {
+      "id": 5,
+      "question": "What is required to define reasonable and accurate cost estimates, assess risk, and create a project schedule?",
+      "options": [
+        "Product objectives and scope",
+        "Alternative solutions",
+        "Technical and management constraints",
+        "Umbrella activities"
+      ],
+      "correctAnswer": 2,
+      "difficulty": "hard"
+    }
+  ],
+  "createdAt": "2025-03-22T07:24:47.355Z",
+  "thumbnail": "https://picsum.photos/seed/1742628287355/400/300",
+  "progress": {
+    "user-1744386069040-tbmosvy": [
+      {
+        "score": 20,
+        "date": "2025-04-11T17:24:33.555Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 40,
+        "date": "2025-04-11T17:29:30.203Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 3,
+            "isCorrect": true
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          }
+        ]
+      }
+    ]
+  }
+}

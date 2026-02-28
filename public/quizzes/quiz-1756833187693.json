@@ -1,0 +1,107 @@
+{
+  "id": "quiz-1756833187693",
+  "title": "xyz",
+  "description": "Generated from Science Textbook - Class VII - Chapter: Chapter 8: Winds, Storms and Cyclones",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Why do winds occur, according to the chapter?",
+      "options": [
+        "Because of differences in temperature",
+        "Because of the Earth's rotation",
+        "Because of differences in air pressure",
+        "Because of water evaporation"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Option 2 is correct because winds are caused by differences in air pressure. When air pressure is higher in one area than another, air moves from the high-pressure area to the low-pressure area, creating wind."
+    },
+    {
+      "id": 2,
+      "question": "What are storms and cyclones, as mentioned in the chapter?",
+      "options": [
+        "Natural disasters caused by water",
+        "Peaceful weather phenomena",
+        "Violent weather phenomena that can cause destruction",
+        "Created by human activities"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Option 3 is correct because the chapter states that storms and cyclones are violent weather phenomena that can cause destruction. They are formed when air pressure and temperature differences create a low-pressure center with strong winds rotating around it."
+    },
+    {
+      "id": 3,
+      "question": "How do winds, storms, and cyclones relate to each other?",
+      "options": [
+        "They are all unrelated weather phenomena",
+        "Winds cause storms and cyclones",
+        "Storms and cyclones are caused by differences in air pressure, which also causes winds",
+        "They are all caused by water evaporation"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Option 2 is correct because winds, storms, and cyclones are all related to each other through differences in air pressure. Winds are caused by differences in air pressure, and storms and cyclones are violent weather phenomena that form due to these differences in air pressure."
+    },
+    {
+      "id": 4,
+      "question": "What is the primary difference between a storm and a cyclone?",
+      "options": [
+        "A storm is smaller than a cyclone",
+        "A cyclone is smaller than a storm",
+        "A storm is a type of cyclone",
+        "A cyclone is a type of storm"
+      ],
+      "correctAnswer": 3,
+      "explanation": "Option 3 is correct because a cyclone is a type of storm. A cyclone is a low-pressure system with strong winds rotating around a center of low atmospheric pressure. A storm is a larger-scale weather system that can include a cyclone."
+    },
+    {
+      "id": 5,
+      "question": "What can winds, storms, and cyclones do to human-built structures?",
+      "options": [
+        "Make them stronger",
+        "Keep them clean",
+        "Cause destruction",
+        "Make them taller"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Option 3 is correct because winds, storms, and cyclones can cause destruction to human-built structures. Strong winds and heavy rain can damage buildings, uproot trees, and cause flooding, leading to significant property damage and loss of life."
+    }
+  ],
+  "createdAt": "2025-09-02T17:13:07.693Z",
+  "thumbnail": "https://picsum.photos/seed/1756833187693/400/300",
+  "sourceType": "textbook",
+  "sourceFileName": "Science Textbook - Class VII",
+  "difficulty": "medium",
+  "progress": {
+    "user-1756833111031-ixmwffv": [
+      {
+        "score": 0,
+        "date": "2025-09-02T17:13:39.347Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          }
+        ]
+      }
+    ]
+  }
+}

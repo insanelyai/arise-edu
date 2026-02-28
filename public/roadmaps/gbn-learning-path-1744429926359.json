@@ -1,0 +1,529 @@
+{
+  "title": "gbn Learning Path",
+  "experience": "beginner",
+  "timeEstimate": "6-8 months",
+  "overview": "A practical beginner roadmap to learn gbn, focusing on essential concepts and resources.",
+  "stages": [
+    {
+      "name": "Fundamentals",
+      "description": "Understanding basic concepts and principles",
+      "skills": [
+        "Basic Concepts",
+        "Key Principles",
+        "Terminology",
+        "Core Theories",
+        "Basic Tools",
+        "Setup & Installation"
+      ],
+      "duration": "2-3 weeks",
+      "resources": [
+        {
+          "name": "gbn Basics Tutorial",
+          "type": "video"
+        },
+        {
+          "name": "gbn Fundamentals Guide",
+          "type": "article"
+        },
+        {
+          "name": "gbn Practice Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "gbn Getting Started Guide",
+          "type": "book"
+        }
+      ]
+    },
+    {
+      "name": "Core Concepts",
+      "description": "Mastering essential principles and theories",
+      "skills": [
+        "Core Theories",
+        "Basic Applications",
+        "Problem Solving",
+        "Analysis",
+        "Data Structures",
+        "Basic Algorithms"
+      ],
+      "duration": "2-3 weeks",
+      "resources": [
+        {
+          "name": "gbn Core Course",
+          "type": "course"
+        },
+        {
+          "name": "gbn Theory Guide",
+          "type": "article"
+        },
+        {
+          "name": "gbn Core Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "gbn Practice Problems",
+          "type": "exercise"
+        }
+      ]
+    },
+    {
+      "name": "Advanced Concepts",
+      "description": "Exploring complex topics and advanced theories",
+      "skills": [
+        "Advanced Topics",
+        "Complex Applications",
+        "Best Practices",
+        "Problem Solving",
+        "Algorithms",
+        "Design Patterns"
+      ],
+      "duration": "3-4 weeks",
+      "resources": [
+        {
+          "name": "gbn Advanced Course",
+          "type": "course"
+        },
+        {
+          "name": "gbn Case Studies",
+          "type": "article"
+        },
+        {
+          "name": "gbn Advanced Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "gbn Advanced Tutorials",
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "name": "Practical Application",
+      "description": "Applying knowledge in real-world scenarios",
+      "skills": [
+        "Project Work",
+        "Case Studies",
+        "Hands-on Practice",
+        "Industry Best Practices",
+        "Debugging",
+        "Testing"
+      ],
+      "duration": "3-4 weeks",
+      "resources": [
+        {
+          "name": "gbn Project Guide",
+          "type": "book"
+        },
+        {
+          "name": "gbn Industry Examples",
+          "type": "article"
+        },
+        {
+          "name": "gbn Final Project",
+          "type": "course"
+        },
+        {
+          "name": "gbn Practice Projects",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Advanced Applications",
+      "description": "Working on complex real-world applications",
+      "skills": [
+        "Complex Projects",
+        "System Design",
+        "Architecture",
+        "Integration",
+        "Performance Optimization",
+        "Security"
+      ],
+      "duration": "4-5 weeks",
+      "resources": [
+        {
+          "name": "gbn Advanced Projects",
+          "type": "course"
+        },
+        {
+          "name": "gbn System Design Guide",
+          "type": "book"
+        },
+        {
+          "name": "gbn Advanced Case Studies",
+          "type": "article"
+        },
+        {
+          "name": "gbn Enterprise Applications",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Specialization",
+      "description": "Focusing on specific areas of expertise",
+      "skills": [
+        "Specialized Knowledge",
+        "Niche Applications",
+        "Industry Focus",
+        "Advanced Techniques",
+        "Domain Expertise",
+        "Custom Solutions"
+      ],
+      "duration": "4-5 weeks",
+      "resources": [
+        {
+          "name": "gbn Specialization Course",
+          "type": "course"
+        },
+        {
+          "name": "gbn Industry Guide",
+          "type": "book"
+        },
+        {
+          "name": "gbn Specialized Projects",
+          "type": "course"
+        },
+        {
+          "name": "gbn Domain-Specific Training",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Expert Level",
+      "description": "Achieving mastery in advanced techniques",
+      "skills": [
+        "Expert Knowledge",
+        "Advanced Methodologies",
+        "Innovation",
+        "Leadership",
+        "Mentoring",
+        "Architecture Design"
+      ],
+      "duration": "5-6 weeks",
+      "resources": [
+        {
+          "name": "gbn Expert Course",
+          "type": "course"
+        },
+        {
+          "name": "gbn Advanced Research",
+          "type": "article"
+        },
+        {
+          "name": "gbn Expert Workshops",
+          "type": "course"
+        },
+        {
+          "name": "gbn Master Class",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Research & Innovation",
+      "description": "Exploring cutting-edge developments and research",
+      "skills": [
+        "Research Methods",
+        "Innovation",
+        "Future Trends",
+        "Emerging Technologies",
+        "Publication",
+        "Patent Development"
+      ],
+      "duration": "5-6 weeks",
+      "resources": [
+        {
+          "name": "gbn Research Methods",
+          "type": "course"
+        },
+        {
+          "name": "gbn Innovation Guide",
+          "type": "book"
+        },
+        {
+          "name": "gbn Research Projects",
+          "type": "course"
+        },
+        {
+          "name": "gbn Future Trends",
+          "type": "course"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "name": "gbn Fundamentals Course",
+      "type": "course"
+    },
+    {
+      "name": "gbn Practice Exercises",
+      "type": "exercise"
+    },
+    {
+      "name": "gbn Study Guide",
+      "type": "book"
+    },
+    {
+      "name": "gbn Video Tutorials",
+      "type": "video"
+    },
+    {
+      "name": "gbn Community Forum",
+      "type": "community"
+    },
+    {
+      "name": "gbn Research Papers",
+      "type": "article"
+    },
+    {
+      "name": "gbn Expert Interviews",
+      "type": "video"
+    },
+    {
+      "name": "gbn Industry Reports",
+      "type": "article"
+    },
+    {
+      "name": "gbn Code Examples",
+      "type": "exercise"
+    },
+    {
+      "name": "gbn Best Practices Guide",
+      "type": "book"
+    }
+  ],
+  "proTips": [
+    "Practice regularly by building small projects",
+    "Join communities for help and support",
+    "Experiment with different resources and find what works best for you",
+    "Track your progress and celebrate milestones",
+    "Share your learning journey with others",
+    "Review and revise concepts regularly",
+    "Build a portfolio of projects",
+    "Network with other learners and experts"
+  ],
+  "id": "gbn-learning-path-1744429926359",
+  "userId": "user-1743065512995",
+  "createdAt": "2025-04-12T03:52:06.359Z",
+  "progress": [
+    {
+      "stageId": "fundamentals",
+      "stageName": "Fundamentals",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "gbn-basics-tutorial",
+          "resourceName": "gbn Basics Tutorial",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-fundamentals-guide",
+          "resourceName": "gbn Fundamentals Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-practice-exercises",
+          "resourceName": "gbn Practice Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-getting-started-guide",
+          "resourceName": "gbn Getting Started Guide",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "core-concepts",
+      "stageName": "Core Concepts",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "gbn-core-course",
+          "resourceName": "gbn Core Course",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-theory-guide",
+          "resourceName": "gbn Theory Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-core-exercises",
+          "resourceName": "gbn Core Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-practice-problems",
+          "resourceName": "gbn Practice Problems",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "advanced-concepts",
+      "stageName": "Advanced Concepts",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "gbn-advanced-course",
+          "resourceName": "gbn Advanced Course",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-case-studies",
+          "resourceName": "gbn Case Studies",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-advanced-exercises",
+          "resourceName": "gbn Advanced Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-advanced-tutorials",
+          "resourceName": "gbn Advanced Tutorials",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "practical-application",
+      "stageName": "Practical Application",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "gbn-project-guide",
+          "resourceName": "gbn Project Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-industry-examples",
+          "resourceName": "gbn Industry Examples",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-final-project",
+          "resourceName": "gbn Final Project",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-practice-projects",
+          "resourceName": "gbn Practice Projects",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "advanced-applications",
+      "stageName": "Advanced Applications",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "gbn-advanced-projects",
+          "resourceName": "gbn Advanced Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-system-design-guide",
+          "resourceName": "gbn System Design Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-advanced-case-studies",
+          "resourceName": "gbn Advanced Case Studies",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-enterprise-applications",
+          "resourceName": "gbn Enterprise Applications",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "specialization",
+      "stageName": "Specialization",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "gbn-specialization-course",
+          "resourceName": "gbn Specialization Course",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-industry-guide",
+          "resourceName": "gbn Industry Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-specialized-projects",
+          "resourceName": "gbn Specialized Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-domain-specific-training",
+          "resourceName": "gbn Domain-Specific Training",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "expert-level",
+      "stageName": "Expert Level",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "gbn-expert-course",
+          "resourceName": "gbn Expert Course",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-advanced-research",
+          "resourceName": "gbn Advanced Research",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-expert-workshops",
+          "resourceName": "gbn Expert Workshops",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-master-class",
+          "resourceName": "gbn Master Class",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "research---innovation",
+      "stageName": "Research & Innovation",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "gbn-research-methods",
+          "resourceName": "gbn Research Methods",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-innovation-guide",
+          "resourceName": "gbn Innovation Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-research-projects",
+          "resourceName": "gbn Research Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "gbn-future-trends",
+          "resourceName": "gbn Future Trends",
+          "completed": false
+        }
+      ]
+    }
+  ]
+}

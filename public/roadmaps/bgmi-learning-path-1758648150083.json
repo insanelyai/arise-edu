@@ -1,0 +1,529 @@
+{
+  "title": "bgmi Learning Path",
+  "experience": "beginner",
+  "timeEstimate": "6-8 months",
+  "overview": "A practical beginner roadmap to learn bgmi, focusing on essential concepts and resources.",
+  "stages": [
+    {
+      "name": "Fundamentals",
+      "description": "Understanding basic concepts and principles",
+      "skills": [
+        "Basic Concepts",
+        "Key Principles",
+        "Terminology",
+        "Core Theories",
+        "Basic Tools",
+        "Setup & Installation"
+      ],
+      "duration": "2-3 weeks",
+      "resources": [
+        {
+          "name": "bgmi Basics Tutorial",
+          "type": "video"
+        },
+        {
+          "name": "bgmi Fundamentals Guide",
+          "type": "article"
+        },
+        {
+          "name": "bgmi Practice Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "bgmi Getting Started Guide",
+          "type": "book"
+        }
+      ]
+    },
+    {
+      "name": "Core Concepts",
+      "description": "Mastering essential principles and theories",
+      "skills": [
+        "Core Theories",
+        "Basic Applications",
+        "Problem Solving",
+        "Analysis",
+        "Data Structures",
+        "Basic Algorithms"
+      ],
+      "duration": "2-3 weeks",
+      "resources": [
+        {
+          "name": "bgmi Core Course",
+          "type": "course"
+        },
+        {
+          "name": "bgmi Theory Guide",
+          "type": "article"
+        },
+        {
+          "name": "bgmi Core Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "bgmi Practice Problems",
+          "type": "exercise"
+        }
+      ]
+    },
+    {
+      "name": "Advanced Concepts",
+      "description": "Exploring complex topics and advanced theories",
+      "skills": [
+        "Advanced Topics",
+        "Complex Applications",
+        "Best Practices",
+        "Problem Solving",
+        "Algorithms",
+        "Design Patterns"
+      ],
+      "duration": "3-4 weeks",
+      "resources": [
+        {
+          "name": "bgmi Advanced Course",
+          "type": "course"
+        },
+        {
+          "name": "bgmi Case Studies",
+          "type": "article"
+        },
+        {
+          "name": "bgmi Advanced Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "bgmi Advanced Tutorials",
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "name": "Practical Application",
+      "description": "Applying knowledge in real-world scenarios",
+      "skills": [
+        "Project Work",
+        "Case Studies",
+        "Hands-on Practice",
+        "Industry Best Practices",
+        "Debugging",
+        "Testing"
+      ],
+      "duration": "3-4 weeks",
+      "resources": [
+        {
+          "name": "bgmi Project Guide",
+          "type": "book"
+        },
+        {
+          "name": "bgmi Industry Examples",
+          "type": "article"
+        },
+        {
+          "name": "bgmi Final Project",
+          "type": "course"
+        },
+        {
+          "name": "bgmi Practice Projects",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Advanced Applications",
+      "description": "Working on complex real-world applications",
+      "skills": [
+        "Complex Projects",
+        "System Design",
+        "Architecture",
+        "Integration",
+        "Performance Optimization",
+        "Security"
+      ],
+      "duration": "4-5 weeks",
+      "resources": [
+        {
+          "name": "bgmi Advanced Projects",
+          "type": "course"
+        },
+        {
+          "name": "bgmi System Design Guide",
+          "type": "book"
+        },
+        {
+          "name": "bgmi Advanced Case Studies",
+          "type": "article"
+        },
+        {
+          "name": "bgmi Enterprise Applications",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Specialization",
+      "description": "Focusing on specific areas of expertise",
+      "skills": [
+        "Specialized Knowledge",
+        "Niche Applications",
+        "Industry Focus",
+        "Advanced Techniques",
+        "Domain Expertise",
+        "Custom Solutions"
+      ],
+      "duration": "4-5 weeks",
+      "resources": [
+        {
+          "name": "bgmi Specialization Course",
+          "type": "course"
+        },
+        {
+          "name": "bgmi Industry Guide",
+          "type": "book"
+        },
+        {
+          "name": "bgmi Specialized Projects",
+          "type": "course"
+        },
+        {
+          "name": "bgmi Domain-Specific Training",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Expert Level",
+      "description": "Achieving mastery in advanced techniques",
+      "skills": [
+        "Expert Knowledge",
+        "Advanced Methodologies",
+        "Innovation",
+        "Leadership",
+        "Mentoring",
+        "Architecture Design"
+      ],
+      "duration": "5-6 weeks",
+      "resources": [
+        {
+          "name": "bgmi Expert Course",
+          "type": "course"
+        },
+        {
+          "name": "bgmi Advanced Research",
+          "type": "article"
+        },
+        {
+          "name": "bgmi Expert Workshops",
+          "type": "course"
+        },
+        {
+          "name": "bgmi Master Class",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Research & Innovation",
+      "description": "Exploring cutting-edge developments and research",
+      "skills": [
+        "Research Methods",
+        "Innovation",
+        "Future Trends",
+        "Emerging Technologies",
+        "Publication",
+        "Patent Development"
+      ],
+      "duration": "5-6 weeks",
+      "resources": [
+        {
+          "name": "bgmi Research Methods",
+          "type": "course"
+        },
+        {
+          "name": "bgmi Innovation Guide",
+          "type": "book"
+        },
+        {
+          "name": "bgmi Research Projects",
+          "type": "course"
+        },
+        {
+          "name": "bgmi Future Trends",
+          "type": "course"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "name": "bgmi Fundamentals Course",
+      "type": "course"
+    },
+    {
+      "name": "bgmi Practice Exercises",
+      "type": "exercise"
+    },
+    {
+      "name": "bgmi Study Guide",
+      "type": "book"
+    },
+    {
+      "name": "bgmi Video Tutorials",
+      "type": "video"
+    },
+    {
+      "name": "bgmi Community Forum",
+      "type": "community"
+    },
+    {
+      "name": "bgmi Research Papers",
+      "type": "article"
+    },
+    {
+      "name": "bgmi Expert Interviews",
+      "type": "video"
+    },
+    {
+      "name": "bgmi Industry Reports",
+      "type": "article"
+    },
+    {
+      "name": "bgmi Code Examples",
+      "type": "exercise"
+    },
+    {
+      "name": "bgmi Best Practices Guide",
+      "type": "book"
+    }
+  ],
+  "proTips": [
+    "Practice regularly by building small projects",
+    "Join communities for help and support",
+    "Experiment with different resources and find what works best for you",
+    "Track your progress and celebrate milestones",
+    "Share your learning journey with others",
+    "Review and revise concepts regularly",
+    "Build a portfolio of projects",
+    "Network with other learners and experts"
+  ],
+  "id": "bgmi-learning-path-1758648150083",
+  "userId": "68d2af645451cdbe80682b1c",
+  "createdAt": "2025-09-23T17:22:30.083Z",
+  "progress": [
+    {
+      "stageId": "fundamentals",
+      "stageName": "Fundamentals",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "bgmi-basics-tutorial",
+          "resourceName": "bgmi Basics Tutorial",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-fundamentals-guide",
+          "resourceName": "bgmi Fundamentals Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-practice-exercises",
+          "resourceName": "bgmi Practice Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-getting-started-guide",
+          "resourceName": "bgmi Getting Started Guide",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "core-concepts",
+      "stageName": "Core Concepts",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "bgmi-core-course",
+          "resourceName": "bgmi Core Course",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-theory-guide",
+          "resourceName": "bgmi Theory Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-core-exercises",
+          "resourceName": "bgmi Core Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-practice-problems",
+          "resourceName": "bgmi Practice Problems",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "advanced-concepts",
+      "stageName": "Advanced Concepts",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "bgmi-advanced-course",
+          "resourceName": "bgmi Advanced Course",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-case-studies",
+          "resourceName": "bgmi Case Studies",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-advanced-exercises",
+          "resourceName": "bgmi Advanced Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-advanced-tutorials",
+          "resourceName": "bgmi Advanced Tutorials",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "practical-application",
+      "stageName": "Practical Application",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "bgmi-project-guide",
+          "resourceName": "bgmi Project Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-industry-examples",
+          "resourceName": "bgmi Industry Examples",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-final-project",
+          "resourceName": "bgmi Final Project",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-practice-projects",
+          "resourceName": "bgmi Practice Projects",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "advanced-applications",
+      "stageName": "Advanced Applications",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "bgmi-advanced-projects",
+          "resourceName": "bgmi Advanced Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-system-design-guide",
+          "resourceName": "bgmi System Design Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-advanced-case-studies",
+          "resourceName": "bgmi Advanced Case Studies",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-enterprise-applications",
+          "resourceName": "bgmi Enterprise Applications",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "specialization",
+      "stageName": "Specialization",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "bgmi-specialization-course",
+          "resourceName": "bgmi Specialization Course",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-industry-guide",
+          "resourceName": "bgmi Industry Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-specialized-projects",
+          "resourceName": "bgmi Specialized Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-domain-specific-training",
+          "resourceName": "bgmi Domain-Specific Training",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "expert-level",
+      "stageName": "Expert Level",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "bgmi-expert-course",
+          "resourceName": "bgmi Expert Course",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-advanced-research",
+          "resourceName": "bgmi Advanced Research",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-expert-workshops",
+          "resourceName": "bgmi Expert Workshops",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-master-class",
+          "resourceName": "bgmi Master Class",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "research---innovation",
+      "stageName": "Research & Innovation",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "bgmi-research-methods",
+          "resourceName": "bgmi Research Methods",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-innovation-guide",
+          "resourceName": "bgmi Innovation Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-research-projects",
+          "resourceName": "bgmi Research Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "bgmi-future-trends",
+          "resourceName": "bgmi Future Trends",
+          "completed": false
+        }
+      ]
+    }
+  ]
+}

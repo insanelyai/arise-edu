@@ -1,0 +1,529 @@
+{
+  "title": "se Learning Path",
+  "experience": "beginner",
+  "timeEstimate": "6-8 months",
+  "overview": "A practical beginner roadmap to learn se, focusing on essential concepts and resources.",
+  "stages": [
+    {
+      "name": "Fundamentals",
+      "description": "Understanding basic concepts and principles",
+      "skills": [
+        "Basic Concepts",
+        "Key Principles",
+        "Terminology",
+        "Core Theories",
+        "Basic Tools",
+        "Setup & Installation"
+      ],
+      "duration": "2-3 weeks",
+      "resources": [
+        {
+          "name": "se Basics Tutorial",
+          "type": "video"
+        },
+        {
+          "name": "se Fundamentals Guide",
+          "type": "article"
+        },
+        {
+          "name": "se Practice Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "se Getting Started Guide",
+          "type": "book"
+        }
+      ]
+    },
+    {
+      "name": "Core Concepts",
+      "description": "Mastering essential principles and theories",
+      "skills": [
+        "Core Theories",
+        "Basic Applications",
+        "Problem Solving",
+        "Analysis",
+        "Data Structures",
+        "Basic Algorithms"
+      ],
+      "duration": "2-3 weeks",
+      "resources": [
+        {
+          "name": "se Core Course",
+          "type": "course"
+        },
+        {
+          "name": "se Theory Guide",
+          "type": "article"
+        },
+        {
+          "name": "se Core Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "se Practice Problems",
+          "type": "exercise"
+        }
+      ]
+    },
+    {
+      "name": "Advanced Concepts",
+      "description": "Exploring complex topics and advanced theories",
+      "skills": [
+        "Advanced Topics",
+        "Complex Applications",
+        "Best Practices",
+        "Problem Solving",
+        "Algorithms",
+        "Design Patterns"
+      ],
+      "duration": "3-4 weeks",
+      "resources": [
+        {
+          "name": "se Advanced Course",
+          "type": "course"
+        },
+        {
+          "name": "se Case Studies",
+          "type": "article"
+        },
+        {
+          "name": "se Advanced Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "se Advanced Tutorials",
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "name": "Practical Application",
+      "description": "Applying knowledge in real-world scenarios",
+      "skills": [
+        "Project Work",
+        "Case Studies",
+        "Hands-on Practice",
+        "Industry Best Practices",
+        "Debugging",
+        "Testing"
+      ],
+      "duration": "3-4 weeks",
+      "resources": [
+        {
+          "name": "se Project Guide",
+          "type": "book"
+        },
+        {
+          "name": "se Industry Examples",
+          "type": "article"
+        },
+        {
+          "name": "se Final Project",
+          "type": "course"
+        },
+        {
+          "name": "se Practice Projects",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Advanced Applications",
+      "description": "Working on complex real-world applications",
+      "skills": [
+        "Complex Projects",
+        "System Design",
+        "Architecture",
+        "Integration",
+        "Performance Optimization",
+        "Security"
+      ],
+      "duration": "4-5 weeks",
+      "resources": [
+        {
+          "name": "se Advanced Projects",
+          "type": "course"
+        },
+        {
+          "name": "se System Design Guide",
+          "type": "book"
+        },
+        {
+          "name": "se Advanced Case Studies",
+          "type": "article"
+        },
+        {
+          "name": "se Enterprise Applications",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Specialization",
+      "description": "Focusing on specific areas of expertise",
+      "skills": [
+        "Specialized Knowledge",
+        "Niche Applications",
+        "Industry Focus",
+        "Advanced Techniques",
+        "Domain Expertise",
+        "Custom Solutions"
+      ],
+      "duration": "4-5 weeks",
+      "resources": [
+        {
+          "name": "se Specialization Course",
+          "type": "course"
+        },
+        {
+          "name": "se Industry Guide",
+          "type": "book"
+        },
+        {
+          "name": "se Specialized Projects",
+          "type": "course"
+        },
+        {
+          "name": "se Domain-Specific Training",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Expert Level",
+      "description": "Achieving mastery in advanced techniques",
+      "skills": [
+        "Expert Knowledge",
+        "Advanced Methodologies",
+        "Innovation",
+        "Leadership",
+        "Mentoring",
+        "Architecture Design"
+      ],
+      "duration": "5-6 weeks",
+      "resources": [
+        {
+          "name": "se Expert Course",
+          "type": "course"
+        },
+        {
+          "name": "se Advanced Research",
+          "type": "article"
+        },
+        {
+          "name": "se Expert Workshops",
+          "type": "course"
+        },
+        {
+          "name": "se Master Class",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Research & Innovation",
+      "description": "Exploring cutting-edge developments and research",
+      "skills": [
+        "Research Methods",
+        "Innovation",
+        "Future Trends",
+        "Emerging Technologies",
+        "Publication",
+        "Patent Development"
+      ],
+      "duration": "5-6 weeks",
+      "resources": [
+        {
+          "name": "se Research Methods",
+          "type": "course"
+        },
+        {
+          "name": "se Innovation Guide",
+          "type": "book"
+        },
+        {
+          "name": "se Research Projects",
+          "type": "course"
+        },
+        {
+          "name": "se Future Trends",
+          "type": "course"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "name": "se Fundamentals Course",
+      "type": "course"
+    },
+    {
+      "name": "se Practice Exercises",
+      "type": "exercise"
+    },
+    {
+      "name": "se Study Guide",
+      "type": "book"
+    },
+    {
+      "name": "se Video Tutorials",
+      "type": "video"
+    },
+    {
+      "name": "se Community Forum",
+      "type": "community"
+    },
+    {
+      "name": "se Research Papers",
+      "type": "article"
+    },
+    {
+      "name": "se Expert Interviews",
+      "type": "video"
+    },
+    {
+      "name": "se Industry Reports",
+      "type": "article"
+    },
+    {
+      "name": "se Code Examples",
+      "type": "exercise"
+    },
+    {
+      "name": "se Best Practices Guide",
+      "type": "book"
+    }
+  ],
+  "proTips": [
+    "Practice regularly by building small projects",
+    "Join communities for help and support",
+    "Experiment with different resources and find what works best for you",
+    "Track your progress and celebrate milestones",
+    "Share your learning journey with others",
+    "Review and revise concepts regularly",
+    "Build a portfolio of projects",
+    "Network with other learners and experts"
+  ],
+  "id": "se-learning-path-1744387361674",
+  "userId": "user-1744386069040-tbmosvy",
+  "createdAt": "2025-04-11T16:02:41.674Z",
+  "progress": [
+    {
+      "stageId": "fundamentals",
+      "stageName": "Fundamentals",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "se-basics-tutorial",
+          "resourceName": "se Basics Tutorial",
+          "completed": false
+        },
+        {
+          "resourceId": "se-fundamentals-guide",
+          "resourceName": "se Fundamentals Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "se-practice-exercises",
+          "resourceName": "se Practice Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "se-getting-started-guide",
+          "resourceName": "se Getting Started Guide",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "core-concepts",
+      "stageName": "Core Concepts",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "se-core-course",
+          "resourceName": "se Core Course",
+          "completed": false
+        },
+        {
+          "resourceId": "se-theory-guide",
+          "resourceName": "se Theory Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "se-core-exercises",
+          "resourceName": "se Core Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "se-practice-problems",
+          "resourceName": "se Practice Problems",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "advanced-concepts",
+      "stageName": "Advanced Concepts",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "se-advanced-course",
+          "resourceName": "se Advanced Course",
+          "completed": false
+        },
+        {
+          "resourceId": "se-case-studies",
+          "resourceName": "se Case Studies",
+          "completed": false
+        },
+        {
+          "resourceId": "se-advanced-exercises",
+          "resourceName": "se Advanced Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "se-advanced-tutorials",
+          "resourceName": "se Advanced Tutorials",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "practical-application",
+      "stageName": "Practical Application",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "se-project-guide",
+          "resourceName": "se Project Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "se-industry-examples",
+          "resourceName": "se Industry Examples",
+          "completed": false
+        },
+        {
+          "resourceId": "se-final-project",
+          "resourceName": "se Final Project",
+          "completed": false
+        },
+        {
+          "resourceId": "se-practice-projects",
+          "resourceName": "se Practice Projects",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "advanced-applications",
+      "stageName": "Advanced Applications",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "se-advanced-projects",
+          "resourceName": "se Advanced Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "se-system-design-guide",
+          "resourceName": "se System Design Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "se-advanced-case-studies",
+          "resourceName": "se Advanced Case Studies",
+          "completed": false
+        },
+        {
+          "resourceId": "se-enterprise-applications",
+          "resourceName": "se Enterprise Applications",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "specialization",
+      "stageName": "Specialization",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "se-specialization-course",
+          "resourceName": "se Specialization Course",
+          "completed": false
+        },
+        {
+          "resourceId": "se-industry-guide",
+          "resourceName": "se Industry Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "se-specialized-projects",
+          "resourceName": "se Specialized Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "se-domain-specific-training",
+          "resourceName": "se Domain-Specific Training",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "expert-level",
+      "stageName": "Expert Level",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "se-expert-course",
+          "resourceName": "se Expert Course",
+          "completed": false
+        },
+        {
+          "resourceId": "se-advanced-research",
+          "resourceName": "se Advanced Research",
+          "completed": false
+        },
+        {
+          "resourceId": "se-expert-workshops",
+          "resourceName": "se Expert Workshops",
+          "completed": false
+        },
+        {
+          "resourceId": "se-master-class",
+          "resourceName": "se Master Class",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "research---innovation",
+      "stageName": "Research & Innovation",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "se-research-methods",
+          "resourceName": "se Research Methods",
+          "completed": false
+        },
+        {
+          "resourceId": "se-innovation-guide",
+          "resourceName": "se Innovation Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "se-research-projects",
+          "resourceName": "se Research Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "se-future-trends",
+          "resourceName": "se Future Trends",
+          "completed": false
+        }
+      ]
+    }
+  ]
+}

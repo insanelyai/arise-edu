@@ -1,0 +1,240 @@
+{
+  "id": "quiz-1743970539374",
+  "title": "TYRH",
+  "description": "Generated from Science Textbook - Class VII - Chapter: Chapter 14: Electric Current and its Effects",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the main factor that defines electric current?",
+      "options": [
+        "Voltage",
+        "Resistance",
+        "Electric charge",
+        "Time"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 2,
+      "question": "Which of the following effects is NOT produced by electric current?",
+      "options": [
+        "Heating",
+        "Lighting",
+        "Magnetic",
+        "Chemical"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 3,
+      "question": "In which of these situations would electric current NOT produce a magnetic effect?",
+      "options": [
+        "Passing through a wire",
+        "Moving near a magnet",
+        "Passing through a solenoid",
+        "None of the above"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 4,
+      "question": "Which of the following is a consequence of the heating effect of electric current?",
+      "options": [
+        "Light bulbs glowing",
+        "Electric motors spinning",
+        "Iron getting magnetized",
+        "Water boiling"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 5,
+      "question": "How does electric current produce chemical effects?",
+      "options": [
+        "By breaking chemical bonds",
+        "By forming new compounds",
+        "By supplying energy to reactions",
+        "All of the above"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 6,
+      "question": "What is the name of the device that measures electric current?",
+      "options": [
+        "Voltmeter",
+        "Ammeter",
+        "Ohmmeter",
+        "Galvanometer"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 7,
+      "question": "What is the unit of electric current?",
+      "options": [
+        "Volt",
+        "Ampere",
+        "Ohm",
+        "Watt"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 8,
+      "question": "What happens to electric current when the resistance increases?",
+      "options": [
+        "It decreases",
+        "It increases",
+        "It stays the same",
+        "It becomes unstable"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 9,
+      "question": "What is the relationship between voltage, current, and resistance?",
+      "options": [
+        "V = I * R",
+        "I = V / R",
+        "R = V / I",
+        "I = V + R"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 10,
+      "question": "Why do electric eels use electric current?",
+      "options": [
+        "To communicate",
+        "To navigate",
+        "To stun prey",
+        "To generate body heat"
+      ],
+      "correctAnswer": 2
+    }
+  ],
+  "createdAt": "2025-04-06T20:15:39.374Z",
+  "thumbnail": "https://picsum.photos/seed/1743970539374/400/300",
+  "sourceType": "textbook",
+  "sourceFileName": "Science Textbook - Class VII",
+  "difficulty": "medium",
+  "progress": {
+    "user-1743078876902-d1u55h4": [
+      {
+        "score": 40,
+        "date": "2025-04-06T20:16:09.644Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 0,
+            "isCorrect": true
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 6,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 7,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 8,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 9,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 10,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          }
+        ]
+      }
+    ],
+    "user-1744351029110-wgu7zuf": [
+      {
+        "score": 20,
+        "date": "2025-04-11T09:41:07.817Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 0,
+            "isCorrect": true
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 6,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 7,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 8,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 9,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 10,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "id": "quiz-1744430263828",
+  "title": "demo",
+  "description": "Generated from Science Textbook - Class VII - Chapter: Chapter 16: Water: A Precious Resource",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Why is water essential for life?",
+      "options": [
+        "Because it makes up 70% of the Earth's surface",
+        "Because it is necessary for photosynthesis in plants",
+        "Because it is vital for the survival and proper functioning of all known forms of life",
+        "Because it is a universal solvent"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Option 2 is correct because water is indeed necessary for photosynthesis in plants, but it is also crucial for the survival and proper functioning of all known forms of life, making it essential for life."
+    },
+    {
+      "id": 2,
+      "question": "What does it mean to conserve water?",
+      "options": [
+        "To clean water for reuse",
+        "To use water wisely and avoid wastage",
+        "To turn water into ice",
+        "To extract water from the air"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Option 1 is correct because to conserve water means to use it wisely and avoid wastage. This includes simple actions like turning off the tap while brushing your teeth and fixing leaks promptly."
+    },
+    {
+      "id": 3,
+      "question": "What is judicious use of water?",
+      "options": [
+        "Using water only when necessary",
+        "Using water only for cooking",
+        "Using water only for bathing",
+        "Using water only for drinking"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Option 0 is correct because judicious use of water means using it only when necessary and avoiding wastage. This includes using water efficiently in all activities, not just limited to cooking, bathing, or drinking."
+    },
+    {
+      "id": 4,
+      "question": "What is one way to save water at home?",
+      "options": [
+        "Use a hose to water the garden",
+        "Take long showers",
+        "Fix leaks promptly",
+        "Leave the tap running while washing dishes"
+      ],
+      "correctAnswer": 2,
+      "explanation": "Option 2 is correct because fixing leaks promptly can save a significant amount of water. A small leak can waste as much as 20 gallons of water per day, while a large leak can waste hundreds of gallons."
+    },
+    {
+      "id": 5,
+      "question": "Why is water conservation important?",
+      "options": [
+        "To prevent floods",
+        "To ensure there is enough water for everyone",
+        "To generate electricity",
+        "To grow more crops"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Option 1 is correct because water conservation is important to ensure there is enough water for everyone, including future generations. It also helps prevent water-related disasters such as floods and droughts."
+    }
+  ],
+  "createdAt": "2025-04-12T03:57:43.828Z",
+  "thumbnail": "https://picsum.photos/seed/1744430263828/400/300",
+  "sourceType": "textbook",
+  "sourceFileName": "Science Textbook - Class VII",
+  "difficulty": "medium",
+  "progress": {
+    "user-1743065512995": [
+      {
+        "score": 60,
+        "date": "2025-04-12T03:58:07.561Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 0,
+            "isCorrect": true
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          }
+        ]
+      }
+    ],
+    "67bb175e6df26d8605db6a60": [
+      {
+        "score": 60,
+        "date": "2025-06-20T17:08:37.855Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          }
+        ]
+      }
+    ]
+  }
+}

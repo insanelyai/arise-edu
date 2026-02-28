@@ -1,0 +1,64 @@
+{
+  "id": "quiz-1742628713137",
+  "title": "XYZ",
+  "description": "Generated from nilesh.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is the purpose of the 'Components' object in the given code?",
+      "options": [
+        "It defines various GUI components used in the application",
+        "It defines the versions of the libraries used in the application",
+        "It defines the configuration settings for the application",
+        "It defines the dependencies required for the application"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 2,
+      "question": "What is the role of the 'Configs' object in the given code?",
+      "options": [
+        "It defines various GUI components used in the application",
+        "It defines the versions of the libraries used in the application",
+        "It defines the configuration settings for the application",
+        "It defines the dependencies required for the application"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 3,
+      "question": "What is the purpose of the 'dependencies' block in the given code?",
+      "options": [
+        "It defines various GUI components used in the application",
+        "It defines the versions of the libraries used in the application",
+        "It defines the configuration settings for the application",
+        "It defines the dependencies required for the application"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 4,
+      "question": "What does the 'SQLiteOpenHelper' class do in Android?",
+      "options": [
+        "It automatically manages the creation and update of the database",
+        "It is used to establish a connection with the database",
+        "It is used to retrieve data from the database",
+        "It is used to insert data into the database"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 5,
+      "question": "What is the purpose of the 'GPSTracker' class in the given code?",
+      "options": [
+        "It is used to track the device's GPS location",
+        "It is used to manage the device's screen orientation",
+        "It is used to handle the device's touch events",
+        "It is used to manage the device's network connections"
+      ],
+      "correctAnswer": 0
+    }
+  ],
+  "createdAt": "2025-03-22T07:31:53.137Z",
+  "thumbnail": "https://picsum.photos/seed/1742628713137/400/300"
+}

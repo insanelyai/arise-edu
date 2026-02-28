@@ -1,0 +1,64 @@
+{
+  "id": "quiz-1742844240590",
+  "title": "demo",
+  "description": "Generated from Hemant Kadam Project 2025.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is Hemant Kadam's current professional focus?",
+      "options": [
+        "Data Science",
+        "Graphic Design",
+        "Full-stack Development and Content Creation",
+        "Digital Marketing"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 2,
+      "question": "Where did Hemant complete his Diploma in Computer Engineering?",
+      "options": [
+        "Viva College of Diploma Engineering and Technology",
+        "Shree L. R. Tiwari College of Engineering",
+        "Mumbai University",
+        "ARISE"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 3,
+      "question": "Which of the following skills is NOT mentioned in Hemant's skillset?",
+      "options": [
+        "Database Management",
+        "Server-side scripting",
+        "Angular",
+        "React.js"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 4,
+      "question": "Which of Hemant's projects was a finalist at a Google Hackathon?",
+      "options": [
+        "OneStop",
+        "SynerzyAI",
+        "TalentLink",
+        "KreateAI"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 5,
+      "question": "What is the main goal of the 'OneStop' project?",
+      "options": [
+        "AI Tool for Image, Video, and Audio Generation",
+        "A platform for brands to connect with influencers",
+        "Your ultimate training and placement destination",
+        "An AI-driven tool for social media content creation"
+      ],
+      "correctAnswer": 2
+    }
+  ],
+  "createdAt": "2025-03-24T19:24:00.590Z",
+  "thumbnail": "https://picsum.photos/seed/1742844240590/400/300"
+}

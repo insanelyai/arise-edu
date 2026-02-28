@@ -1,0 +1,97 @@
+{
+  "id": "quiz-1743021035698",
+  "title": "javascript operators",
+  "description": "Generated from javascript_operators.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What are the types of operators supported in JavaScript?",
+      "options": [
+        "Arithmetic Operators",
+        "Comparison Operators",
+        "Logical or Relational Operators",
+        "Assignment Operators",
+        "Conditional or Ternary Operators",
+        "Bitwise Operators"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 2,
+      "question": "What is the output of the following code: var a = 3; var b = '10'; result = (type of a == 'number') ? 'a is numeric' : 'a is string'; document.write(result);",
+      "options": [
+        "a is numeric",
+        "a is string"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 3,
+      "question": "What is the purpose of the Bitwise OR operator (|) in JavaScript?",
+      "options": [
+        "It performs a logical OR operation on two operands.",
+        "It performs a bitwise OR operation on two operands.",
+        "It performs a bitwise XOR operation on two operands.",
+        "It performs a bitwise AND operation on two operands."
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 4,
+      "question": "What is the output of the following code: var a = 5; var b = 2; result = (a > b) ? 'a is greater than b' : 'a is not greater than b'; document.write(result);",
+      "options": [
+        "a is greater than b",
+        "a is not greater than b"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 5,
+      "question": "What is the result of the following code: var a = 10; a += 5; document.write(a);",
+      "options": [
+        "6",
+        "10",
+        "15",
+        "16"
+      ],
+      "correctAnswer": 2
+    }
+  ],
+  "createdAt": "2025-03-26T20:30:35.698Z",
+  "thumbnail": "https://picsum.photos/seed/1743021035698/400/300",
+  "progress": {
+    "user-1744386069040-tbmosvy": [
+      {
+        "score": 20,
+        "date": "2025-04-11T17:29:13.102Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 5,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          }
+        ]
+      }
+    ]
+  }
+}

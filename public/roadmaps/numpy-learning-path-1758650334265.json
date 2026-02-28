@@ -1,0 +1,529 @@
+{
+  "title": "Numpy Learning Path",
+  "experience": "beginner",
+  "timeEstimate": "6-8 months",
+  "overview": "A practical beginner roadmap to learn Numpy, focusing on essential concepts and resources.",
+  "stages": [
+    {
+      "name": "Fundamentals",
+      "description": "Understanding basic concepts and principles",
+      "skills": [
+        "Basic Concepts",
+        "Key Principles",
+        "Terminology",
+        "Core Theories",
+        "Basic Tools",
+        "Setup & Installation"
+      ],
+      "duration": "2-3 weeks",
+      "resources": [
+        {
+          "name": "Numpy Basics Tutorial",
+          "type": "video"
+        },
+        {
+          "name": "Numpy Fundamentals Guide",
+          "type": "article"
+        },
+        {
+          "name": "Numpy Practice Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "Numpy Getting Started Guide",
+          "type": "book"
+        }
+      ]
+    },
+    {
+      "name": "Core Concepts",
+      "description": "Mastering essential principles and theories",
+      "skills": [
+        "Core Theories",
+        "Basic Applications",
+        "Problem Solving",
+        "Analysis",
+        "Data Structures",
+        "Basic Algorithms"
+      ],
+      "duration": "2-3 weeks",
+      "resources": [
+        {
+          "name": "Numpy Core Course",
+          "type": "course"
+        },
+        {
+          "name": "Numpy Theory Guide",
+          "type": "article"
+        },
+        {
+          "name": "Numpy Core Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "Numpy Practice Problems",
+          "type": "exercise"
+        }
+      ]
+    },
+    {
+      "name": "Advanced Concepts",
+      "description": "Exploring complex topics and advanced theories",
+      "skills": [
+        "Advanced Topics",
+        "Complex Applications",
+        "Best Practices",
+        "Problem Solving",
+        "Algorithms",
+        "Design Patterns"
+      ],
+      "duration": "3-4 weeks",
+      "resources": [
+        {
+          "name": "Numpy Advanced Course",
+          "type": "course"
+        },
+        {
+          "name": "Numpy Case Studies",
+          "type": "article"
+        },
+        {
+          "name": "Numpy Advanced Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "Numpy Advanced Tutorials",
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "name": "Practical Application",
+      "description": "Applying knowledge in real-world scenarios",
+      "skills": [
+        "Project Work",
+        "Case Studies",
+        "Hands-on Practice",
+        "Industry Best Practices",
+        "Debugging",
+        "Testing"
+      ],
+      "duration": "3-4 weeks",
+      "resources": [
+        {
+          "name": "Numpy Project Guide",
+          "type": "book"
+        },
+        {
+          "name": "Numpy Industry Examples",
+          "type": "article"
+        },
+        {
+          "name": "Numpy Final Project",
+          "type": "course"
+        },
+        {
+          "name": "Numpy Practice Projects",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Advanced Applications",
+      "description": "Working on complex real-world applications",
+      "skills": [
+        "Complex Projects",
+        "System Design",
+        "Architecture",
+        "Integration",
+        "Performance Optimization",
+        "Security"
+      ],
+      "duration": "4-5 weeks",
+      "resources": [
+        {
+          "name": "Numpy Advanced Projects",
+          "type": "course"
+        },
+        {
+          "name": "Numpy System Design Guide",
+          "type": "book"
+        },
+        {
+          "name": "Numpy Advanced Case Studies",
+          "type": "article"
+        },
+        {
+          "name": "Numpy Enterprise Applications",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Specialization",
+      "description": "Focusing on specific areas of expertise",
+      "skills": [
+        "Specialized Knowledge",
+        "Niche Applications",
+        "Industry Focus",
+        "Advanced Techniques",
+        "Domain Expertise",
+        "Custom Solutions"
+      ],
+      "duration": "4-5 weeks",
+      "resources": [
+        {
+          "name": "Numpy Specialization Course",
+          "type": "course"
+        },
+        {
+          "name": "Numpy Industry Guide",
+          "type": "book"
+        },
+        {
+          "name": "Numpy Specialized Projects",
+          "type": "course"
+        },
+        {
+          "name": "Numpy Domain-Specific Training",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Expert Level",
+      "description": "Achieving mastery in advanced techniques",
+      "skills": [
+        "Expert Knowledge",
+        "Advanced Methodologies",
+        "Innovation",
+        "Leadership",
+        "Mentoring",
+        "Architecture Design"
+      ],
+      "duration": "5-6 weeks",
+      "resources": [
+        {
+          "name": "Numpy Expert Course",
+          "type": "course"
+        },
+        {
+          "name": "Numpy Advanced Research",
+          "type": "article"
+        },
+        {
+          "name": "Numpy Expert Workshops",
+          "type": "course"
+        },
+        {
+          "name": "Numpy Master Class",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Research & Innovation",
+      "description": "Exploring cutting-edge developments and research",
+      "skills": [
+        "Research Methods",
+        "Innovation",
+        "Future Trends",
+        "Emerging Technologies",
+        "Publication",
+        "Patent Development"
+      ],
+      "duration": "5-6 weeks",
+      "resources": [
+        {
+          "name": "Numpy Research Methods",
+          "type": "course"
+        },
+        {
+          "name": "Numpy Innovation Guide",
+          "type": "book"
+        },
+        {
+          "name": "Numpy Research Projects",
+          "type": "course"
+        },
+        {
+          "name": "Numpy Future Trends",
+          "type": "course"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "name": "Numpy Fundamentals Course",
+      "type": "course"
+    },
+    {
+      "name": "Numpy Practice Exercises",
+      "type": "exercise"
+    },
+    {
+      "name": "Numpy Study Guide",
+      "type": "book"
+    },
+    {
+      "name": "Numpy Video Tutorials",
+      "type": "video"
+    },
+    {
+      "name": "Numpy Community Forum",
+      "type": "community"
+    },
+    {
+      "name": "Numpy Research Papers",
+      "type": "article"
+    },
+    {
+      "name": "Numpy Expert Interviews",
+      "type": "video"
+    },
+    {
+      "name": "Numpy Industry Reports",
+      "type": "article"
+    },
+    {
+      "name": "Numpy Code Examples",
+      "type": "exercise"
+    },
+    {
+      "name": "Numpy Best Practices Guide",
+      "type": "book"
+    }
+  ],
+  "proTips": [
+    "Practice regularly by building small projects",
+    "Join communities for help and support",
+    "Experiment with different resources and find what works best for you",
+    "Track your progress and celebrate milestones",
+    "Share your learning journey with others",
+    "Review and revise concepts regularly",
+    "Build a portfolio of projects",
+    "Network with other learners and experts"
+  ],
+  "id": "numpy-learning-path-1758650334265",
+  "userId": "68d2af645451cdbe80682b1c",
+  "createdAt": "2025-09-23T17:58:54.265Z",
+  "progress": [
+    {
+      "stageId": "fundamentals",
+      "stageName": "Fundamentals",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "numpy-basics-tutorial",
+          "resourceName": "Numpy Basics Tutorial",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-fundamentals-guide",
+          "resourceName": "Numpy Fundamentals Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-practice-exercises",
+          "resourceName": "Numpy Practice Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-getting-started-guide",
+          "resourceName": "Numpy Getting Started Guide",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "core-concepts",
+      "stageName": "Core Concepts",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "numpy-core-course",
+          "resourceName": "Numpy Core Course",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-theory-guide",
+          "resourceName": "Numpy Theory Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-core-exercises",
+          "resourceName": "Numpy Core Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-practice-problems",
+          "resourceName": "Numpy Practice Problems",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "advanced-concepts",
+      "stageName": "Advanced Concepts",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "numpy-advanced-course",
+          "resourceName": "Numpy Advanced Course",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-case-studies",
+          "resourceName": "Numpy Case Studies",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-advanced-exercises",
+          "resourceName": "Numpy Advanced Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-advanced-tutorials",
+          "resourceName": "Numpy Advanced Tutorials",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "practical-application",
+      "stageName": "Practical Application",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "numpy-project-guide",
+          "resourceName": "Numpy Project Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-industry-examples",
+          "resourceName": "Numpy Industry Examples",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-final-project",
+          "resourceName": "Numpy Final Project",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-practice-projects",
+          "resourceName": "Numpy Practice Projects",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "advanced-applications",
+      "stageName": "Advanced Applications",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "numpy-advanced-projects",
+          "resourceName": "Numpy Advanced Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-system-design-guide",
+          "resourceName": "Numpy System Design Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-advanced-case-studies",
+          "resourceName": "Numpy Advanced Case Studies",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-enterprise-applications",
+          "resourceName": "Numpy Enterprise Applications",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "specialization",
+      "stageName": "Specialization",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "numpy-specialization-course",
+          "resourceName": "Numpy Specialization Course",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-industry-guide",
+          "resourceName": "Numpy Industry Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-specialized-projects",
+          "resourceName": "Numpy Specialized Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-domain-specific-training",
+          "resourceName": "Numpy Domain-Specific Training",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "expert-level",
+      "stageName": "Expert Level",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "numpy-expert-course",
+          "resourceName": "Numpy Expert Course",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-advanced-research",
+          "resourceName": "Numpy Advanced Research",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-expert-workshops",
+          "resourceName": "Numpy Expert Workshops",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-master-class",
+          "resourceName": "Numpy Master Class",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "research---innovation",
+      "stageName": "Research & Innovation",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "numpy-research-methods",
+          "resourceName": "Numpy Research Methods",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-innovation-guide",
+          "resourceName": "Numpy Innovation Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-research-projects",
+          "resourceName": "Numpy Research Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "numpy-future-trends",
+          "resourceName": "Numpy Future Trends",
+          "completed": false
+        }
+      ]
+    }
+  ]
+}

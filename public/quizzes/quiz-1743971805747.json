@@ -1,0 +1,202 @@
+{
+  "id": "quiz-1743971805747",
+  "title": "Science quiz",
+  "description": "Generated from Science Textbook - Class VII - Chapter: Chapter 8: Winds, Storms and Cyclones",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Why do winds occur, according to the text?",
+      "options": [
+        "Because of differences in temperature",
+        "Because of Earth's rotation",
+        "Because of differences in air pressure",
+        "Because of water evaporation"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The correct answer is C. Winds occur due to differences in air pressure. According to the principles of atmospheric science, air flows from areas of high pressure to areas of low pressure, creating winds. This air movement is driven by the uneven heating of the Earth's surface, which leads to variations in air pressure across different regions. The differences in air pressure are the primary driver of wind formation."
+    },
+    {
+      "id": 2,
+      "question": "What are storms and cyclones, as mentioned in the chapter?",
+      "options": [
+        "Peaceful weather events",
+        "Atmospheric conditions with no negative effects",
+        "Violent weather phenomena that can cause destruction",
+        "Natural disasters that only happen in the ocean"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The correct answer is C. Storms and cyclones are violent weather phenomena that can cause destruction. They are characterized by strong winds, heavy rainfall, and can lead to flooding, property damage, and even loss of life. Storms and cyclones are not peaceful weather events (A) or atmospheric conditions with no negative effects (B), and they are not limited to the ocean (D). They are powerful natural disasters that can occur on land and have significant, adverse impacts on the environment and human populations."
+    },
+    {
+      "id": 3,
+      "question": "In kids mode: How do winds start, as explained in the text?",
+      "options": [
+        "From people blowing really hard",
+        "From machines creating air pressure differences",
+        "From differences in the warmth of the air",
+        "From drizzle turning into heavy rain"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The correct answer is C. Differences in the warmth of the air cause winds to start. Warm air rises, creating a low-pressure area, while cooler air sinks, creating a high-pressure area. This difference in air pressure drives the movement of air, resulting in the formation of winds."
+    },
+    {
+      "id": 4,
+      "question": "Which of the following is NOT a reason for winds, as stated in the text?",
+      "options": [
+        "Earth's rotation",
+        "Differences in air pressure",
+        "Differences in temperature",
+        "Differences in humidity"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The correct answer is D. Differences in humidity.\n\nThe text states that the three main reasons for winds are differences in air pressure, differences in temperature, and the Earth's rotation. Humidity, which is the amount of water vapor in the air, is not one of the primary drivers of wind formation. Differences in humidity may affect wind patterns, but it is not considered a fundamental cause of winds, unlike the other three factors mentioned in the options."
+    },
+    {
+      "id": 5,
+      "question": "What best describes storms and cyclones, according to the chapter?",
+      "options": [
+        "Everyday weather occurrences with no consequences",
+        "Natural phenomena that can lead to significant damage",
+        "Rare events that only happen in cold places",
+        "Phenomena that only affect the ocean and its life"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The correct answer is B. Storms and cyclones are natural phenomena that can lead to significant damage. These powerful weather events, such as hurricanes, typhoons, and tornadoes, can cause widespread destruction to property, infrastructure, and even loss of life. They are characterized by strong winds, heavy rainfall, and often accompanied by flooding, storm surges, and other severe weather conditions, making them a serious threat to people and the environment."
+    }
+  ],
+  "createdAt": "2025-04-06T20:36:45.747Z",
+  "thumbnail": "https://picsum.photos/seed/1743971805747/400/300",
+  "sourceType": "textbook",
+  "sourceFileName": "Science Textbook - Class VII",
+  "difficulty": "medium",
+  "progress": {
+    "user-1743065512995": [
+      {
+        "score": 0,
+        "date": "2025-04-06T20:37:01.838Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          }
+        ]
+      }
+    ],
+    "user-1744386069040-tbmosvy": [
+      {
+        "score": 20,
+        "date": "2025-04-11T16:02:17.554Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 20,
+        "date": "2025-04-11T17:36:27.350Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 20,
+        "date": "2025-04-11T21:36:14.711Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          }
+        ]
+      }
+    ]
+  }
+}

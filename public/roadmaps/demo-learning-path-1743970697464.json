@@ -1,0 +1,529 @@
+{
+  "title": "DEMO Learning Path",
+  "experience": "beginner",
+  "timeEstimate": "6-8 months",
+  "overview": "A practical beginner roadmap to learn DEMO, focusing on essential concepts and resources.",
+  "stages": [
+    {
+      "name": "Fundamentals",
+      "description": "Understanding basic concepts and principles",
+      "skills": [
+        "Basic Concepts",
+        "Key Principles",
+        "Terminology",
+        "Core Theories",
+        "Basic Tools",
+        "Setup & Installation"
+      ],
+      "duration": "2-3 weeks",
+      "resources": [
+        {
+          "name": "DEMO Basics Tutorial",
+          "type": "video"
+        },
+        {
+          "name": "DEMO Fundamentals Guide",
+          "type": "article"
+        },
+        {
+          "name": "DEMO Practice Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "DEMO Getting Started Guide",
+          "type": "book"
+        }
+      ]
+    },
+    {
+      "name": "Core Concepts",
+      "description": "Mastering essential principles and theories",
+      "skills": [
+        "Core Theories",
+        "Basic Applications",
+        "Problem Solving",
+        "Analysis",
+        "Data Structures",
+        "Basic Algorithms"
+      ],
+      "duration": "2-3 weeks",
+      "resources": [
+        {
+          "name": "DEMO Core Course",
+          "type": "course"
+        },
+        {
+          "name": "DEMO Theory Guide",
+          "type": "article"
+        },
+        {
+          "name": "DEMO Core Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "DEMO Practice Problems",
+          "type": "exercise"
+        }
+      ]
+    },
+    {
+      "name": "Advanced Concepts",
+      "description": "Exploring complex topics and advanced theories",
+      "skills": [
+        "Advanced Topics",
+        "Complex Applications",
+        "Best Practices",
+        "Problem Solving",
+        "Algorithms",
+        "Design Patterns"
+      ],
+      "duration": "3-4 weeks",
+      "resources": [
+        {
+          "name": "DEMO Advanced Course",
+          "type": "course"
+        },
+        {
+          "name": "DEMO Case Studies",
+          "type": "article"
+        },
+        {
+          "name": "DEMO Advanced Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "DEMO Advanced Tutorials",
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "name": "Practical Application",
+      "description": "Applying knowledge in real-world scenarios",
+      "skills": [
+        "Project Work",
+        "Case Studies",
+        "Hands-on Practice",
+        "Industry Best Practices",
+        "Debugging",
+        "Testing"
+      ],
+      "duration": "3-4 weeks",
+      "resources": [
+        {
+          "name": "DEMO Project Guide",
+          "type": "book"
+        },
+        {
+          "name": "DEMO Industry Examples",
+          "type": "article"
+        },
+        {
+          "name": "DEMO Final Project",
+          "type": "course"
+        },
+        {
+          "name": "DEMO Practice Projects",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Advanced Applications",
+      "description": "Working on complex real-world applications",
+      "skills": [
+        "Complex Projects",
+        "System Design",
+        "Architecture",
+        "Integration",
+        "Performance Optimization",
+        "Security"
+      ],
+      "duration": "4-5 weeks",
+      "resources": [
+        {
+          "name": "DEMO Advanced Projects",
+          "type": "course"
+        },
+        {
+          "name": "DEMO System Design Guide",
+          "type": "book"
+        },
+        {
+          "name": "DEMO Advanced Case Studies",
+          "type": "article"
+        },
+        {
+          "name": "DEMO Enterprise Applications",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Specialization",
+      "description": "Focusing on specific areas of expertise",
+      "skills": [
+        "Specialized Knowledge",
+        "Niche Applications",
+        "Industry Focus",
+        "Advanced Techniques",
+        "Domain Expertise",
+        "Custom Solutions"
+      ],
+      "duration": "4-5 weeks",
+      "resources": [
+        {
+          "name": "DEMO Specialization Course",
+          "type": "course"
+        },
+        {
+          "name": "DEMO Industry Guide",
+          "type": "book"
+        },
+        {
+          "name": "DEMO Specialized Projects",
+          "type": "course"
+        },
+        {
+          "name": "DEMO Domain-Specific Training",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Expert Level",
+      "description": "Achieving mastery in advanced techniques",
+      "skills": [
+        "Expert Knowledge",
+        "Advanced Methodologies",
+        "Innovation",
+        "Leadership",
+        "Mentoring",
+        "Architecture Design"
+      ],
+      "duration": "5-6 weeks",
+      "resources": [
+        {
+          "name": "DEMO Expert Course",
+          "type": "course"
+        },
+        {
+          "name": "DEMO Advanced Research",
+          "type": "article"
+        },
+        {
+          "name": "DEMO Expert Workshops",
+          "type": "course"
+        },
+        {
+          "name": "DEMO Master Class",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Research & Innovation",
+      "description": "Exploring cutting-edge developments and research",
+      "skills": [
+        "Research Methods",
+        "Innovation",
+        "Future Trends",
+        "Emerging Technologies",
+        "Publication",
+        "Patent Development"
+      ],
+      "duration": "5-6 weeks",
+      "resources": [
+        {
+          "name": "DEMO Research Methods",
+          "type": "course"
+        },
+        {
+          "name": "DEMO Innovation Guide",
+          "type": "book"
+        },
+        {
+          "name": "DEMO Research Projects",
+          "type": "course"
+        },
+        {
+          "name": "DEMO Future Trends",
+          "type": "course"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "name": "DEMO Fundamentals Course",
+      "type": "course"
+    },
+    {
+      "name": "DEMO Practice Exercises",
+      "type": "exercise"
+    },
+    {
+      "name": "DEMO Study Guide",
+      "type": "book"
+    },
+    {
+      "name": "DEMO Video Tutorials",
+      "type": "video"
+    },
+    {
+      "name": "DEMO Community Forum",
+      "type": "community"
+    },
+    {
+      "name": "DEMO Research Papers",
+      "type": "article"
+    },
+    {
+      "name": "DEMO Expert Interviews",
+      "type": "video"
+    },
+    {
+      "name": "DEMO Industry Reports",
+      "type": "article"
+    },
+    {
+      "name": "DEMO Code Examples",
+      "type": "exercise"
+    },
+    {
+      "name": "DEMO Best Practices Guide",
+      "type": "book"
+    }
+  ],
+  "proTips": [
+    "Practice regularly by building small projects",
+    "Join communities for help and support",
+    "Experiment with different resources and find what works best for you",
+    "Track your progress and celebrate milestones",
+    "Share your learning journey with others",
+    "Review and revise concepts regularly",
+    "Build a portfolio of projects",
+    "Network with other learners and experts"
+  ],
+  "id": "demo-learning-path-1743970697464",
+  "userId": "user-1743078876902-d1u55h4",
+  "createdAt": "2025-04-06T20:18:17.464Z",
+  "progress": [
+    {
+      "stageId": "fundamentals",
+      "stageName": "Fundamentals",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "demo-basics-tutorial",
+          "resourceName": "DEMO Basics Tutorial",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-fundamentals-guide",
+          "resourceName": "DEMO Fundamentals Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-practice-exercises",
+          "resourceName": "DEMO Practice Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-getting-started-guide",
+          "resourceName": "DEMO Getting Started Guide",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "core-concepts",
+      "stageName": "Core Concepts",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "demo-core-course",
+          "resourceName": "DEMO Core Course",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-theory-guide",
+          "resourceName": "DEMO Theory Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-core-exercises",
+          "resourceName": "DEMO Core Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-practice-problems",
+          "resourceName": "DEMO Practice Problems",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "advanced-concepts",
+      "stageName": "Advanced Concepts",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "demo-advanced-course",
+          "resourceName": "DEMO Advanced Course",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-case-studies",
+          "resourceName": "DEMO Case Studies",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-advanced-exercises",
+          "resourceName": "DEMO Advanced Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-advanced-tutorials",
+          "resourceName": "DEMO Advanced Tutorials",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "practical-application",
+      "stageName": "Practical Application",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "demo-project-guide",
+          "resourceName": "DEMO Project Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-industry-examples",
+          "resourceName": "DEMO Industry Examples",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-final-project",
+          "resourceName": "DEMO Final Project",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-practice-projects",
+          "resourceName": "DEMO Practice Projects",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "advanced-applications",
+      "stageName": "Advanced Applications",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "demo-advanced-projects",
+          "resourceName": "DEMO Advanced Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-system-design-guide",
+          "resourceName": "DEMO System Design Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-advanced-case-studies",
+          "resourceName": "DEMO Advanced Case Studies",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-enterprise-applications",
+          "resourceName": "DEMO Enterprise Applications",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "specialization",
+      "stageName": "Specialization",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "demo-specialization-course",
+          "resourceName": "DEMO Specialization Course",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-industry-guide",
+          "resourceName": "DEMO Industry Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-specialized-projects",
+          "resourceName": "DEMO Specialized Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-domain-specific-training",
+          "resourceName": "DEMO Domain-Specific Training",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "expert-level",
+      "stageName": "Expert Level",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "demo-expert-course",
+          "resourceName": "DEMO Expert Course",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-advanced-research",
+          "resourceName": "DEMO Advanced Research",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-expert-workshops",
+          "resourceName": "DEMO Expert Workshops",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-master-class",
+          "resourceName": "DEMO Master Class",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "research---innovation",
+      "stageName": "Research & Innovation",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "demo-research-methods",
+          "resourceName": "DEMO Research Methods",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-innovation-guide",
+          "resourceName": "DEMO Innovation Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-research-projects",
+          "resourceName": "DEMO Research Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-future-trends",
+          "resourceName": "DEMO Future Trends",
+          "completed": false
+        }
+      ]
+    }
+  ]
+}

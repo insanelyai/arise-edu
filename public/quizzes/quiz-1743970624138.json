@@ -1,0 +1,444 @@
+{
+  "id": "quiz-1743970624138",
+  "title": "DEMO",
+  "description": "Generated from Science Textbook - Class VII - Chapter: Chapter 6: Physical and Chemical Changes",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which type of change is boiling water?",
+      "options": [
+        "Physical change",
+        "Chemical change",
+        "Reversible change",
+        "Irreversible change"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 2,
+      "question": "What happens during a chemical change?",
+      "options": [
+        "No new substances are formed",
+        "New substances are formed",
+        "The change is reversible",
+        "The change is irreversible"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 3,
+      "question": "If you cut a piece of paper, is it a physical or chemical change?",
+      "options": [
+        "Physical change",
+        "Chemical change",
+        "Reversible change",
+        "Irreversible change"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 4,
+      "question": "What type of change is rusting of iron?",
+      "options": [
+        "Physical change",
+        "Chemical change",
+        "Reversible change",
+        "Irreversible change"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 5,
+      "question": "If you melt a block of ice, is it a physical or chemical change?",
+      "options": [
+        "Physical change",
+        "Chemical change"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 6,
+      "question": "Can you turn water back into ice?",
+      "options": [
+        "Yes, it's a reversible change",
+        "No, it's an irreversible change",
+        "Yes, it's a chemical change",
+        "No, it's a physical change"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 7,
+      "question": "What is the difference between physical and chemical changes?",
+      "options": [
+        "Physical changes are irreversible, chemical changes are reversible",
+        "Physical changes form new substances, chemical changes do not",
+        "Physical changes are reversible, chemical changes are irreversible",
+        "Physical changes do not form new substances, chemical changes do"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 8,
+      "question": "When you bake a cake, is it a physical or chemical change?",
+      "options": [
+        "Physical change",
+        "Chemical change",
+        "Reversible change",
+        "Irreversible change"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 9,
+      "question": "What type of change is burning wood?",
+      "options": [
+        "Physical change",
+        "Chemical change",
+        "Reversible change",
+        "Irreversible change"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 10,
+      "question": "When you mix food coloring with water, is it a physical or chemical change?",
+      "options": [
+        "Physical change",
+        "Chemical change"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 11,
+      "question": "Can you separate the food coloring from the water after mixing?",
+      "options": [
+        "Yes, it's a reversible change",
+        "No, it's an irreversible change",
+        "Yes, it's a physical change",
+        "No, it's a chemical change"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 12,
+      "question": "What type of change is stretching a rubber band?",
+      "options": [
+        "Physical change",
+        "Chemical change",
+        "Reversible change",
+        "Irreversible change"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 13,
+      "question": "If you mix vinegar and baking soda, is it a physical or chemical change?",
+      "options": [
+        "Physical change",
+        "Chemical change"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 14,
+      "question": "Can you separate the vinegar and baking soda after mixing?",
+      "options": [
+        "Yes, it's a reversible change",
+        "No, it's an irreversible change",
+        "Yes, it's a physical change",
+        "No, it's a chemical change"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 15,
+      "question": "What type of change is melting a bar of soap?",
+      "options": [
+        "Physical change",
+        "Chemical change",
+        "Reversible change",
+        "Irreversible change"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 16,
+      "question": "When you tear a piece of cloth, is it a physical or chemical change?",
+      "options": [
+        "Physical change",
+        "Chemical change",
+        "Reversible change",
+        "Irreversible change"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 17,
+      "question": "What type of change is cooking an egg?",
+      "options": [
+        "Physical change",
+        "Chemical change",
+        "Reversible change",
+        "Irreversible change"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 18,
+      "question": "When a leaf changes color in the fall, is it a physical or chemical change?",
+      "options": [
+        "Physical change",
+        "Chemical change",
+        "Reversible change",
+        "Irreversible change"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 19,
+      "question": "What type of change is freezing juice to make a popsicle?",
+      "options": [
+        "Physical change",
+        "Chemical change",
+        "Reversible change",
+        "Irreversible change"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 20,
+      "question": "When you burn a candle, is it a physical or chemical change?",
+      "options": [
+        "Physical change",
+        "Chemical change",
+        "Reversible change",
+        "Irreversible change"
+      ],
+      "correctAnswer": 1
+    }
+  ],
+  "createdAt": "2025-04-06T20:17:04.138Z",
+  "thumbnail": "https://picsum.photos/seed/1743970624138/400/300",
+  "sourceType": "textbook",
+  "sourceFileName": "Science Textbook - Class VII",
+  "difficulty": "medium",
+  "progress": {
+    "user-1743078876902-d1u55h4": [
+      {
+        "score": 40,
+        "date": "2025-04-06T20:18:05.028Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 0,
+            "isCorrect": true
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 6,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 7,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 8,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 9,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 10,
+            "selectedAnswer": 0,
+            "isCorrect": true
+          },
+          {
+            "questionId": 11,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 12,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 13,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 14,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 15,
+            "selectedAnswer": 0,
+            "isCorrect": true
+          },
+          {
+            "questionId": 16,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 17,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 18,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 19,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 20,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          }
+        ]
+      }
+    ],
+    "user-1744351029110-wgu7zuf": [
+      {
+        "score": 35,
+        "date": "2025-04-11T09:47:54.318Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 0,
+            "isCorrect": true
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 6,
+            "selectedAnswer": 0,
+            "isCorrect": true
+          },
+          {
+            "questionId": 7,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 8,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 9,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 10,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 11,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 12,
+            "selectedAnswer": 0,
+            "isCorrect": true
+          },
+          {
+            "questionId": 13,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 14,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 15,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 16,
+            "selectedAnswer": 0,
+            "isCorrect": true
+          },
+          {
+            "questionId": 17,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 18,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 19,
+            "selectedAnswer": 0,
+            "isCorrect": true
+          },
+          {
+            "questionId": 20,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          }
+        ]
+      }
+    ]
+  }
+}

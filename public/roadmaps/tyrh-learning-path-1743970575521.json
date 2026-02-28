@@ -1,0 +1,529 @@
+{
+  "title": "TYRH Learning Path",
+  "experience": "beginner",
+  "timeEstimate": "6-8 months",
+  "overview": "A practical beginner roadmap to learn TYRH, focusing on essential concepts and resources.",
+  "stages": [
+    {
+      "name": "Fundamentals",
+      "description": "Understanding basic concepts and principles",
+      "skills": [
+        "Basic Concepts",
+        "Key Principles",
+        "Terminology",
+        "Core Theories",
+        "Basic Tools",
+        "Setup & Installation"
+      ],
+      "duration": "2-3 weeks",
+      "resources": [
+        {
+          "name": "TYRH Basics Tutorial",
+          "type": "video"
+        },
+        {
+          "name": "TYRH Fundamentals Guide",
+          "type": "article"
+        },
+        {
+          "name": "TYRH Practice Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "TYRH Getting Started Guide",
+          "type": "book"
+        }
+      ]
+    },
+    {
+      "name": "Core Concepts",
+      "description": "Mastering essential principles and theories",
+      "skills": [
+        "Core Theories",
+        "Basic Applications",
+        "Problem Solving",
+        "Analysis",
+        "Data Structures",
+        "Basic Algorithms"
+      ],
+      "duration": "2-3 weeks",
+      "resources": [
+        {
+          "name": "TYRH Core Course",
+          "type": "course"
+        },
+        {
+          "name": "TYRH Theory Guide",
+          "type": "article"
+        },
+        {
+          "name": "TYRH Core Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "TYRH Practice Problems",
+          "type": "exercise"
+        }
+      ]
+    },
+    {
+      "name": "Advanced Concepts",
+      "description": "Exploring complex topics and advanced theories",
+      "skills": [
+        "Advanced Topics",
+        "Complex Applications",
+        "Best Practices",
+        "Problem Solving",
+        "Algorithms",
+        "Design Patterns"
+      ],
+      "duration": "3-4 weeks",
+      "resources": [
+        {
+          "name": "TYRH Advanced Course",
+          "type": "course"
+        },
+        {
+          "name": "TYRH Case Studies",
+          "type": "article"
+        },
+        {
+          "name": "TYRH Advanced Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "TYRH Advanced Tutorials",
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "name": "Practical Application",
+      "description": "Applying knowledge in real-world scenarios",
+      "skills": [
+        "Project Work",
+        "Case Studies",
+        "Hands-on Practice",
+        "Industry Best Practices",
+        "Debugging",
+        "Testing"
+      ],
+      "duration": "3-4 weeks",
+      "resources": [
+        {
+          "name": "TYRH Project Guide",
+          "type": "book"
+        },
+        {
+          "name": "TYRH Industry Examples",
+          "type": "article"
+        },
+        {
+          "name": "TYRH Final Project",
+          "type": "course"
+        },
+        {
+          "name": "TYRH Practice Projects",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Advanced Applications",
+      "description": "Working on complex real-world applications",
+      "skills": [
+        "Complex Projects",
+        "System Design",
+        "Architecture",
+        "Integration",
+        "Performance Optimization",
+        "Security"
+      ],
+      "duration": "4-5 weeks",
+      "resources": [
+        {
+          "name": "TYRH Advanced Projects",
+          "type": "course"
+        },
+        {
+          "name": "TYRH System Design Guide",
+          "type": "book"
+        },
+        {
+          "name": "TYRH Advanced Case Studies",
+          "type": "article"
+        },
+        {
+          "name": "TYRH Enterprise Applications",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Specialization",
+      "description": "Focusing on specific areas of expertise",
+      "skills": [
+        "Specialized Knowledge",
+        "Niche Applications",
+        "Industry Focus",
+        "Advanced Techniques",
+        "Domain Expertise",
+        "Custom Solutions"
+      ],
+      "duration": "4-5 weeks",
+      "resources": [
+        {
+          "name": "TYRH Specialization Course",
+          "type": "course"
+        },
+        {
+          "name": "TYRH Industry Guide",
+          "type": "book"
+        },
+        {
+          "name": "TYRH Specialized Projects",
+          "type": "course"
+        },
+        {
+          "name": "TYRH Domain-Specific Training",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Expert Level",
+      "description": "Achieving mastery in advanced techniques",
+      "skills": [
+        "Expert Knowledge",
+        "Advanced Methodologies",
+        "Innovation",
+        "Leadership",
+        "Mentoring",
+        "Architecture Design"
+      ],
+      "duration": "5-6 weeks",
+      "resources": [
+        {
+          "name": "TYRH Expert Course",
+          "type": "course"
+        },
+        {
+          "name": "TYRH Advanced Research",
+          "type": "article"
+        },
+        {
+          "name": "TYRH Expert Workshops",
+          "type": "course"
+        },
+        {
+          "name": "TYRH Master Class",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Research & Innovation",
+      "description": "Exploring cutting-edge developments and research",
+      "skills": [
+        "Research Methods",
+        "Innovation",
+        "Future Trends",
+        "Emerging Technologies",
+        "Publication",
+        "Patent Development"
+      ],
+      "duration": "5-6 weeks",
+      "resources": [
+        {
+          "name": "TYRH Research Methods",
+          "type": "course"
+        },
+        {
+          "name": "TYRH Innovation Guide",
+          "type": "book"
+        },
+        {
+          "name": "TYRH Research Projects",
+          "type": "course"
+        },
+        {
+          "name": "TYRH Future Trends",
+          "type": "course"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "name": "TYRH Fundamentals Course",
+      "type": "course"
+    },
+    {
+      "name": "TYRH Practice Exercises",
+      "type": "exercise"
+    },
+    {
+      "name": "TYRH Study Guide",
+      "type": "book"
+    },
+    {
+      "name": "TYRH Video Tutorials",
+      "type": "video"
+    },
+    {
+      "name": "TYRH Community Forum",
+      "type": "community"
+    },
+    {
+      "name": "TYRH Research Papers",
+      "type": "article"
+    },
+    {
+      "name": "TYRH Expert Interviews",
+      "type": "video"
+    },
+    {
+      "name": "TYRH Industry Reports",
+      "type": "article"
+    },
+    {
+      "name": "TYRH Code Examples",
+      "type": "exercise"
+    },
+    {
+      "name": "TYRH Best Practices Guide",
+      "type": "book"
+    }
+  ],
+  "proTips": [
+    "Practice regularly by building small projects",
+    "Join communities for help and support",
+    "Experiment with different resources and find what works best for you",
+    "Track your progress and celebrate milestones",
+    "Share your learning journey with others",
+    "Review and revise concepts regularly",
+    "Build a portfolio of projects",
+    "Network with other learners and experts"
+  ],
+  "id": "tyrh-learning-path-1743970575521",
+  "userId": "user-1743078876902-d1u55h4",
+  "createdAt": "2025-04-06T20:16:15.521Z",
+  "progress": [
+    {
+      "stageId": "fundamentals",
+      "stageName": "Fundamentals",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "tyrh-basics-tutorial",
+          "resourceName": "TYRH Basics Tutorial",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-fundamentals-guide",
+          "resourceName": "TYRH Fundamentals Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-practice-exercises",
+          "resourceName": "TYRH Practice Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-getting-started-guide",
+          "resourceName": "TYRH Getting Started Guide",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "core-concepts",
+      "stageName": "Core Concepts",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "tyrh-core-course",
+          "resourceName": "TYRH Core Course",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-theory-guide",
+          "resourceName": "TYRH Theory Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-core-exercises",
+          "resourceName": "TYRH Core Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-practice-problems",
+          "resourceName": "TYRH Practice Problems",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "advanced-concepts",
+      "stageName": "Advanced Concepts",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "tyrh-advanced-course",
+          "resourceName": "TYRH Advanced Course",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-case-studies",
+          "resourceName": "TYRH Case Studies",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-advanced-exercises",
+          "resourceName": "TYRH Advanced Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-advanced-tutorials",
+          "resourceName": "TYRH Advanced Tutorials",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "practical-application",
+      "stageName": "Practical Application",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "tyrh-project-guide",
+          "resourceName": "TYRH Project Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-industry-examples",
+          "resourceName": "TYRH Industry Examples",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-final-project",
+          "resourceName": "TYRH Final Project",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-practice-projects",
+          "resourceName": "TYRH Practice Projects",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "advanced-applications",
+      "stageName": "Advanced Applications",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "tyrh-advanced-projects",
+          "resourceName": "TYRH Advanced Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-system-design-guide",
+          "resourceName": "TYRH System Design Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-advanced-case-studies",
+          "resourceName": "TYRH Advanced Case Studies",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-enterprise-applications",
+          "resourceName": "TYRH Enterprise Applications",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "specialization",
+      "stageName": "Specialization",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "tyrh-specialization-course",
+          "resourceName": "TYRH Specialization Course",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-industry-guide",
+          "resourceName": "TYRH Industry Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-specialized-projects",
+          "resourceName": "TYRH Specialized Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-domain-specific-training",
+          "resourceName": "TYRH Domain-Specific Training",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "expert-level",
+      "stageName": "Expert Level",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "tyrh-expert-course",
+          "resourceName": "TYRH Expert Course",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-advanced-research",
+          "resourceName": "TYRH Advanced Research",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-expert-workshops",
+          "resourceName": "TYRH Expert Workshops",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-master-class",
+          "resourceName": "TYRH Master Class",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "research---innovation",
+      "stageName": "Research & Innovation",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "tyrh-research-methods",
+          "resourceName": "TYRH Research Methods",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-innovation-guide",
+          "resourceName": "TYRH Innovation Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-research-projects",
+          "resourceName": "TYRH Research Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "tyrh-future-trends",
+          "resourceName": "TYRH Future Trends",
+          "completed": false
+        }
+      ]
+    }
+  ]
+}

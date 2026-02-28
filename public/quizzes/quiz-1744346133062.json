@@ -1,0 +1,796 @@
+{
+  "id": "quiz-1744346133062",
+  "title": "transportation in animals and plants",
+  "description": "Generated from Science Textbook - Class VII - Chapter: Chapter 11: Transportation in Animals and Plants",
+  "questions": [
+    {
+      "id": 1,
+      "question": "How do animals transport materials inside their bodies?",
+      "options": [
+        "Through vascular tissues",
+        "With the help of a circulatory system",
+        "Using photosynthesis",
+        "By osmosis"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The correct answer is B. \"With the help of a circulatory system.\"\n\nAnimals have a circulatory system, which is a network of blood vessels, including arteries, veins, and capillaries, that transports blood and other materials (such as oxygen, nutrients, waste products) throughout the body. The circulatory system acts as a transportation system, allowing efficient distribution and exchange of materials within the animal's body."
+    },
+    {
+      "kidsMode": true,
+      "id": 2,
+      "question": "What helps animals like us move stuff around inside our bodies?",
+      "options": [
+        "Our veins and arteries",
+        "The wind",
+        "Water",
+        "Our roots"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The correct answer is A. Our veins and arteries. Veins and arteries are the blood vessels that transport blood throughout the body, carrying oxygen, nutrients, and other essential substances to the cells and organs. This circulatory system is responsible for moving materials around the body, which is crucial for the proper functioning of animals like us."
+    },
+    {
+      "id": 3,
+      "question": "Why are plants not able to use a circulatory system for transportation?",
+      "options": [
+        "Because they have rigid walls",
+        "Since they have chlorophyll",
+        "Due to lack of specialized cells",
+        "Because they are stationary"
+      ],
+      "correctAnswer": 1,
+      "explanation": "The correct answer is B. \"Since they have chlorophyll.\"\n\nPlants are not able to use a circulatory system for transportation because they have chlorophyll, which allows them to perform photosynthesis and directly transport nutrients and water through their tissues using specialized structures like xylem and phloem. This eliminates the need for a complex circulatory system like those found in animals."
+    },
+    {
+      "id": 4,
+      "question": "What are the two main types of vascular tissues in plants?",
+      "options": [
+        "Xylem and Phloem",
+        "Arteries and Veins",
+        "Red and White blood cells",
+        "Photosynthesis and Respiration"
+      ],
+      "correctAnswer": 0,
+      "explanation": "The correct answer is A. Xylem and Phloem.\n\nXylem and phloem are the two main types of vascular tissues in plants. Xylem transports water and dissolved minerals from the roots to the leaves, while phloem transports the products of photosynthesis, such as glucose, to various parts of the plant. This transport system is essential for the plant's growth, development, and survival."
+    },
+    {
+      "id": 5,
+      "question": "Which system is responsible for the transport of materials in both animals and humans?",
+      "options": [
+        "Excretory system",
+        "Nervous system",
+        "Circulatory system",
+        "Digestive system"
+      ],
+      "correctAnswer": 2,
+      "explanation": "The circulatory system is responsible for the transport of materials in both animals and humans because it is the network of blood vessels, including arteries, veins, and capillaries, that circulates blood and essential substances, such as oxygen, nutrients, and waste products, throughout the body."
+    }
+  ],
+  "createdAt": "2025-04-11T04:35:33.062Z",
+  "thumbnail": "https://picsum.photos/seed/1744346133062/400/300",
+  "sourceType": "textbook",
+  "sourceFileName": "Science Textbook - Class VII",
+  "difficulty": "medium",
+  "progress": {
+    "user-1743065512995": [
+      {
+        "score": 40,
+        "date": "2025-04-11T04:35:55.209Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 0,
+            "isCorrect": true
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 40,
+        "date": "2025-04-12T03:41:15.057Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          }
+        ]
+      }
+    ],
+    "user-1744351029110-wgu7zuf": [
+      {
+        "score": 0,
+        "date": "2025-04-11T06:01:48.578Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 20,
+        "date": "2025-04-11T09:40:24.633Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 40,
+        "date": "2025-04-11T09:47:04.534Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "score": 40,
+        "date": "2025-04-11T09:53:46.267Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 0,
+            "isCorrect": true
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "score": 40,
+        "date": "2025-04-11T11:33:01.938Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 0,
+            "isCorrect": true
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "score": 20,
+        "date": "2025-04-11T11:38:45.353Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 0,
+        "date": "2025-04-11T11:45:19.524Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 60,
+        "date": "2025-04-11T11:51:00.190Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "score": 40,
+        "date": "2025-04-11T12:00:08.128Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 40,
+        "date": "2025-04-11T12:08:35.609Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          }
+        ]
+      }
+    ],
+    "user-1744356854624-qrpmjw0": [
+      {
+        "score": 20,
+        "date": "2025-04-11T07:34:47.451Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 0,
+            "isCorrect": true
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 0,
+        "date": "2025-04-11T18:10:40.480Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          }
+        ]
+      }
+    ],
+    "user-1744386069040-tbmosvy": [
+      {
+        "score": 20,
+        "date": "2025-04-11T15:41:21.826Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 0,
+        "date": "2025-04-11T16:01:49.404Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 40,
+        "date": "2025-04-11T17:24:15.804Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 0,
+            "isCorrect": true
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 40,
+        "date": "2025-04-11T17:28:46.385Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 0,
+            "isCorrect": true
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 40,
+        "date": "2025-04-11T17:36:03.235Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 60,
+        "date": "2025-04-11T17:41:08.745Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 0,
+            "isCorrect": true
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "score": 0,
+        "date": "2025-04-11T17:47:31.079Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 60,
+        "date": "2025-04-11T17:51:57.747Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 0,
+            "isCorrect": true
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "score": 20,
+        "date": "2025-04-11T21:30:43.329Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          }
+        ]
+      }
+    ]
+  }
+}

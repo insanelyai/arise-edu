@@ -1,0 +1,529 @@
+{
+  "title": "demo Learning Path",
+  "experience": "beginner",
+  "timeEstimate": "6-8 months",
+  "overview": "A practical beginner roadmap to learn demo, focusing on essential concepts and resources.",
+  "stages": [
+    {
+      "name": "Fundamentals",
+      "description": "Understanding basic concepts and principles",
+      "skills": [
+        "Basic Concepts",
+        "Key Principles",
+        "Terminology",
+        "Core Theories",
+        "Basic Tools",
+        "Setup & Installation"
+      ],
+      "duration": "2-3 weeks",
+      "resources": [
+        {
+          "name": "demo Basics Tutorial",
+          "type": "video"
+        },
+        {
+          "name": "demo Fundamentals Guide",
+          "type": "article"
+        },
+        {
+          "name": "demo Practice Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "demo Getting Started Guide",
+          "type": "book"
+        }
+      ]
+    },
+    {
+      "name": "Core Concepts",
+      "description": "Mastering essential principles and theories",
+      "skills": [
+        "Core Theories",
+        "Basic Applications",
+        "Problem Solving",
+        "Analysis",
+        "Data Structures",
+        "Basic Algorithms"
+      ],
+      "duration": "2-3 weeks",
+      "resources": [
+        {
+          "name": "demo Core Course",
+          "type": "course"
+        },
+        {
+          "name": "demo Theory Guide",
+          "type": "article"
+        },
+        {
+          "name": "demo Core Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "demo Practice Problems",
+          "type": "exercise"
+        }
+      ]
+    },
+    {
+      "name": "Advanced Concepts",
+      "description": "Exploring complex topics and advanced theories",
+      "skills": [
+        "Advanced Topics",
+        "Complex Applications",
+        "Best Practices",
+        "Problem Solving",
+        "Algorithms",
+        "Design Patterns"
+      ],
+      "duration": "3-4 weeks",
+      "resources": [
+        {
+          "name": "demo Advanced Course",
+          "type": "course"
+        },
+        {
+          "name": "demo Case Studies",
+          "type": "article"
+        },
+        {
+          "name": "demo Advanced Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "demo Advanced Tutorials",
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "name": "Practical Application",
+      "description": "Applying knowledge in real-world scenarios",
+      "skills": [
+        "Project Work",
+        "Case Studies",
+        "Hands-on Practice",
+        "Industry Best Practices",
+        "Debugging",
+        "Testing"
+      ],
+      "duration": "3-4 weeks",
+      "resources": [
+        {
+          "name": "demo Project Guide",
+          "type": "book"
+        },
+        {
+          "name": "demo Industry Examples",
+          "type": "article"
+        },
+        {
+          "name": "demo Final Project",
+          "type": "course"
+        },
+        {
+          "name": "demo Practice Projects",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Advanced Applications",
+      "description": "Working on complex real-world applications",
+      "skills": [
+        "Complex Projects",
+        "System Design",
+        "Architecture",
+        "Integration",
+        "Performance Optimization",
+        "Security"
+      ],
+      "duration": "4-5 weeks",
+      "resources": [
+        {
+          "name": "demo Advanced Projects",
+          "type": "course"
+        },
+        {
+          "name": "demo System Design Guide",
+          "type": "book"
+        },
+        {
+          "name": "demo Advanced Case Studies",
+          "type": "article"
+        },
+        {
+          "name": "demo Enterprise Applications",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Specialization",
+      "description": "Focusing on specific areas of expertise",
+      "skills": [
+        "Specialized Knowledge",
+        "Niche Applications",
+        "Industry Focus",
+        "Advanced Techniques",
+        "Domain Expertise",
+        "Custom Solutions"
+      ],
+      "duration": "4-5 weeks",
+      "resources": [
+        {
+          "name": "demo Specialization Course",
+          "type": "course"
+        },
+        {
+          "name": "demo Industry Guide",
+          "type": "book"
+        },
+        {
+          "name": "demo Specialized Projects",
+          "type": "course"
+        },
+        {
+          "name": "demo Domain-Specific Training",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Expert Level",
+      "description": "Achieving mastery in advanced techniques",
+      "skills": [
+        "Expert Knowledge",
+        "Advanced Methodologies",
+        "Innovation",
+        "Leadership",
+        "Mentoring",
+        "Architecture Design"
+      ],
+      "duration": "5-6 weeks",
+      "resources": [
+        {
+          "name": "demo Expert Course",
+          "type": "course"
+        },
+        {
+          "name": "demo Advanced Research",
+          "type": "article"
+        },
+        {
+          "name": "demo Expert Workshops",
+          "type": "course"
+        },
+        {
+          "name": "demo Master Class",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Research & Innovation",
+      "description": "Exploring cutting-edge developments and research",
+      "skills": [
+        "Research Methods",
+        "Innovation",
+        "Future Trends",
+        "Emerging Technologies",
+        "Publication",
+        "Patent Development"
+      ],
+      "duration": "5-6 weeks",
+      "resources": [
+        {
+          "name": "demo Research Methods",
+          "type": "course"
+        },
+        {
+          "name": "demo Innovation Guide",
+          "type": "book"
+        },
+        {
+          "name": "demo Research Projects",
+          "type": "course"
+        },
+        {
+          "name": "demo Future Trends",
+          "type": "course"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "name": "demo Fundamentals Course",
+      "type": "course"
+    },
+    {
+      "name": "demo Practice Exercises",
+      "type": "exercise"
+    },
+    {
+      "name": "demo Study Guide",
+      "type": "book"
+    },
+    {
+      "name": "demo Video Tutorials",
+      "type": "video"
+    },
+    {
+      "name": "demo Community Forum",
+      "type": "community"
+    },
+    {
+      "name": "demo Research Papers",
+      "type": "article"
+    },
+    {
+      "name": "demo Expert Interviews",
+      "type": "video"
+    },
+    {
+      "name": "demo Industry Reports",
+      "type": "article"
+    },
+    {
+      "name": "demo Code Examples",
+      "type": "exercise"
+    },
+    {
+      "name": "demo Best Practices Guide",
+      "type": "book"
+    }
+  ],
+  "proTips": [
+    "Practice regularly by building small projects",
+    "Join communities for help and support",
+    "Experiment with different resources and find what works best for you",
+    "Track your progress and celebrate milestones",
+    "Share your learning journey with others",
+    "Review and revise concepts regularly",
+    "Build a portfolio of projects",
+    "Network with other learners and experts"
+  ],
+  "id": "demo-learning-path-1744430291873",
+  "userId": "user-1743065512995",
+  "createdAt": "2025-04-12T03:58:11.873Z",
+  "progress": [
+    {
+      "stageId": "fundamentals",
+      "stageName": "Fundamentals",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "demo-basics-tutorial",
+          "resourceName": "demo Basics Tutorial",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-fundamentals-guide",
+          "resourceName": "demo Fundamentals Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-practice-exercises",
+          "resourceName": "demo Practice Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-getting-started-guide",
+          "resourceName": "demo Getting Started Guide",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "core-concepts",
+      "stageName": "Core Concepts",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "demo-core-course",
+          "resourceName": "demo Core Course",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-theory-guide",
+          "resourceName": "demo Theory Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-core-exercises",
+          "resourceName": "demo Core Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-practice-problems",
+          "resourceName": "demo Practice Problems",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "advanced-concepts",
+      "stageName": "Advanced Concepts",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "demo-advanced-course",
+          "resourceName": "demo Advanced Course",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-case-studies",
+          "resourceName": "demo Case Studies",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-advanced-exercises",
+          "resourceName": "demo Advanced Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-advanced-tutorials",
+          "resourceName": "demo Advanced Tutorials",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "practical-application",
+      "stageName": "Practical Application",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "demo-project-guide",
+          "resourceName": "demo Project Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-industry-examples",
+          "resourceName": "demo Industry Examples",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-final-project",
+          "resourceName": "demo Final Project",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-practice-projects",
+          "resourceName": "demo Practice Projects",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "advanced-applications",
+      "stageName": "Advanced Applications",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "demo-advanced-projects",
+          "resourceName": "demo Advanced Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-system-design-guide",
+          "resourceName": "demo System Design Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-advanced-case-studies",
+          "resourceName": "demo Advanced Case Studies",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-enterprise-applications",
+          "resourceName": "demo Enterprise Applications",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "specialization",
+      "stageName": "Specialization",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "demo-specialization-course",
+          "resourceName": "demo Specialization Course",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-industry-guide",
+          "resourceName": "demo Industry Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-specialized-projects",
+          "resourceName": "demo Specialized Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-domain-specific-training",
+          "resourceName": "demo Domain-Specific Training",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "expert-level",
+      "stageName": "Expert Level",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "demo-expert-course",
+          "resourceName": "demo Expert Course",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-advanced-research",
+          "resourceName": "demo Advanced Research",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-expert-workshops",
+          "resourceName": "demo Expert Workshops",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-master-class",
+          "resourceName": "demo Master Class",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "research---innovation",
+      "stageName": "Research & Innovation",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "demo-research-methods",
+          "resourceName": "demo Research Methods",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-innovation-guide",
+          "resourceName": "demo Innovation Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-research-projects",
+          "resourceName": "demo Research Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "demo-future-trends",
+          "resourceName": "demo Future Trends",
+          "completed": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,529 @@
+{
+  "title": "MC exp Learning Path",
+  "experience": "beginner",
+  "timeEstimate": "6-8 months",
+  "overview": "A practical beginner roadmap to learn MC exp, focusing on essential concepts and resources.",
+  "stages": [
+    {
+      "name": "Fundamentals",
+      "description": "Understanding basic concepts and principles",
+      "skills": [
+        "Basic Concepts",
+        "Key Principles",
+        "Terminology",
+        "Core Theories",
+        "Basic Tools",
+        "Setup & Installation"
+      ],
+      "duration": "2-3 weeks",
+      "resources": [
+        {
+          "name": "MC exp Basics Tutorial",
+          "type": "video"
+        },
+        {
+          "name": "MC exp Fundamentals Guide",
+          "type": "article"
+        },
+        {
+          "name": "MC exp Practice Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "MC exp Getting Started Guide",
+          "type": "book"
+        }
+      ]
+    },
+    {
+      "name": "Core Concepts",
+      "description": "Mastering essential principles and theories",
+      "skills": [
+        "Core Theories",
+        "Basic Applications",
+        "Problem Solving",
+        "Analysis",
+        "Data Structures",
+        "Basic Algorithms"
+      ],
+      "duration": "2-3 weeks",
+      "resources": [
+        {
+          "name": "MC exp Core Course",
+          "type": "course"
+        },
+        {
+          "name": "MC exp Theory Guide",
+          "type": "article"
+        },
+        {
+          "name": "MC exp Core Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "MC exp Practice Problems",
+          "type": "exercise"
+        }
+      ]
+    },
+    {
+      "name": "Advanced Concepts",
+      "description": "Exploring complex topics and advanced theories",
+      "skills": [
+        "Advanced Topics",
+        "Complex Applications",
+        "Best Practices",
+        "Problem Solving",
+        "Algorithms",
+        "Design Patterns"
+      ],
+      "duration": "3-4 weeks",
+      "resources": [
+        {
+          "name": "MC exp Advanced Course",
+          "type": "course"
+        },
+        {
+          "name": "MC exp Case Studies",
+          "type": "article"
+        },
+        {
+          "name": "MC exp Advanced Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "MC exp Advanced Tutorials",
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "name": "Practical Application",
+      "description": "Applying knowledge in real-world scenarios",
+      "skills": [
+        "Project Work",
+        "Case Studies",
+        "Hands-on Practice",
+        "Industry Best Practices",
+        "Debugging",
+        "Testing"
+      ],
+      "duration": "3-4 weeks",
+      "resources": [
+        {
+          "name": "MC exp Project Guide",
+          "type": "book"
+        },
+        {
+          "name": "MC exp Industry Examples",
+          "type": "article"
+        },
+        {
+          "name": "MC exp Final Project",
+          "type": "course"
+        },
+        {
+          "name": "MC exp Practice Projects",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Advanced Applications",
+      "description": "Working on complex real-world applications",
+      "skills": [
+        "Complex Projects",
+        "System Design",
+        "Architecture",
+        "Integration",
+        "Performance Optimization",
+        "Security"
+      ],
+      "duration": "4-5 weeks",
+      "resources": [
+        {
+          "name": "MC exp Advanced Projects",
+          "type": "course"
+        },
+        {
+          "name": "MC exp System Design Guide",
+          "type": "book"
+        },
+        {
+          "name": "MC exp Advanced Case Studies",
+          "type": "article"
+        },
+        {
+          "name": "MC exp Enterprise Applications",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Specialization",
+      "description": "Focusing on specific areas of expertise",
+      "skills": [
+        "Specialized Knowledge",
+        "Niche Applications",
+        "Industry Focus",
+        "Advanced Techniques",
+        "Domain Expertise",
+        "Custom Solutions"
+      ],
+      "duration": "4-5 weeks",
+      "resources": [
+        {
+          "name": "MC exp Specialization Course",
+          "type": "course"
+        },
+        {
+          "name": "MC exp Industry Guide",
+          "type": "book"
+        },
+        {
+          "name": "MC exp Specialized Projects",
+          "type": "course"
+        },
+        {
+          "name": "MC exp Domain-Specific Training",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Expert Level",
+      "description": "Achieving mastery in advanced techniques",
+      "skills": [
+        "Expert Knowledge",
+        "Advanced Methodologies",
+        "Innovation",
+        "Leadership",
+        "Mentoring",
+        "Architecture Design"
+      ],
+      "duration": "5-6 weeks",
+      "resources": [
+        {
+          "name": "MC exp Expert Course",
+          "type": "course"
+        },
+        {
+          "name": "MC exp Advanced Research",
+          "type": "article"
+        },
+        {
+          "name": "MC exp Expert Workshops",
+          "type": "course"
+        },
+        {
+          "name": "MC exp Master Class",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Research & Innovation",
+      "description": "Exploring cutting-edge developments and research",
+      "skills": [
+        "Research Methods",
+        "Innovation",
+        "Future Trends",
+        "Emerging Technologies",
+        "Publication",
+        "Patent Development"
+      ],
+      "duration": "5-6 weeks",
+      "resources": [
+        {
+          "name": "MC exp Research Methods",
+          "type": "course"
+        },
+        {
+          "name": "MC exp Innovation Guide",
+          "type": "book"
+        },
+        {
+          "name": "MC exp Research Projects",
+          "type": "course"
+        },
+        {
+          "name": "MC exp Future Trends",
+          "type": "course"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "name": "MC exp Fundamentals Course",
+      "type": "course"
+    },
+    {
+      "name": "MC exp Practice Exercises",
+      "type": "exercise"
+    },
+    {
+      "name": "MC exp Study Guide",
+      "type": "book"
+    },
+    {
+      "name": "MC exp Video Tutorials",
+      "type": "video"
+    },
+    {
+      "name": "MC exp Community Forum",
+      "type": "community"
+    },
+    {
+      "name": "MC exp Research Papers",
+      "type": "article"
+    },
+    {
+      "name": "MC exp Expert Interviews",
+      "type": "video"
+    },
+    {
+      "name": "MC exp Industry Reports",
+      "type": "article"
+    },
+    {
+      "name": "MC exp Code Examples",
+      "type": "exercise"
+    },
+    {
+      "name": "MC exp Best Practices Guide",
+      "type": "book"
+    }
+  ],
+  "proTips": [
+    "Practice regularly by building small projects",
+    "Join communities for help and support",
+    "Experiment with different resources and find what works best for you",
+    "Track your progress and celebrate milestones",
+    "Share your learning journey with others",
+    "Review and revise concepts regularly",
+    "Build a portfolio of projects",
+    "Network with other learners and experts"
+  ],
+  "id": "mc-exp-learning-path-1744387412420",
+  "userId": "user-1744386069040-tbmosvy",
+  "createdAt": "2025-04-11T16:03:32.420Z",
+  "progress": [
+    {
+      "stageId": "fundamentals",
+      "stageName": "Fundamentals",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "mc-exp-basics-tutorial",
+          "resourceName": "MC exp Basics Tutorial",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-fundamentals-guide",
+          "resourceName": "MC exp Fundamentals Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-practice-exercises",
+          "resourceName": "MC exp Practice Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-getting-started-guide",
+          "resourceName": "MC exp Getting Started Guide",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "core-concepts",
+      "stageName": "Core Concepts",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "mc-exp-core-course",
+          "resourceName": "MC exp Core Course",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-theory-guide",
+          "resourceName": "MC exp Theory Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-core-exercises",
+          "resourceName": "MC exp Core Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-practice-problems",
+          "resourceName": "MC exp Practice Problems",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "advanced-concepts",
+      "stageName": "Advanced Concepts",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "mc-exp-advanced-course",
+          "resourceName": "MC exp Advanced Course",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-case-studies",
+          "resourceName": "MC exp Case Studies",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-advanced-exercises",
+          "resourceName": "MC exp Advanced Exercises",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-advanced-tutorials",
+          "resourceName": "MC exp Advanced Tutorials",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "practical-application",
+      "stageName": "Practical Application",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "mc-exp-project-guide",
+          "resourceName": "MC exp Project Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-industry-examples",
+          "resourceName": "MC exp Industry Examples",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-final-project",
+          "resourceName": "MC exp Final Project",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-practice-projects",
+          "resourceName": "MC exp Practice Projects",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "advanced-applications",
+      "stageName": "Advanced Applications",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "mc-exp-advanced-projects",
+          "resourceName": "MC exp Advanced Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-system-design-guide",
+          "resourceName": "MC exp System Design Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-advanced-case-studies",
+          "resourceName": "MC exp Advanced Case Studies",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-enterprise-applications",
+          "resourceName": "MC exp Enterprise Applications",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "specialization",
+      "stageName": "Specialization",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "mc-exp-specialization-course",
+          "resourceName": "MC exp Specialization Course",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-industry-guide",
+          "resourceName": "MC exp Industry Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-specialized-projects",
+          "resourceName": "MC exp Specialized Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-domain-specific-training",
+          "resourceName": "MC exp Domain-Specific Training",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "expert-level",
+      "stageName": "Expert Level",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "mc-exp-expert-course",
+          "resourceName": "MC exp Expert Course",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-advanced-research",
+          "resourceName": "MC exp Advanced Research",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-expert-workshops",
+          "resourceName": "MC exp Expert Workshops",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-master-class",
+          "resourceName": "MC exp Master Class",
+          "completed": false
+        }
+      ]
+    },
+    {
+      "stageId": "research---innovation",
+      "stageName": "Research & Innovation",
+      "completed": false,
+      "resources": [
+        {
+          "resourceId": "mc-exp-research-methods",
+          "resourceName": "MC exp Research Methods",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-innovation-guide",
+          "resourceName": "MC exp Innovation Guide",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-research-projects",
+          "resourceName": "MC exp Research Projects",
+          "completed": false
+        },
+        {
+          "resourceId": "mc-exp-future-trends",
+          "resourceName": "MC exp Future Trends",
+          "completed": false
+        }
+      ]
+    }
+  ]
+}

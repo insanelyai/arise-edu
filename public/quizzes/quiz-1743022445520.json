@@ -1,0 +1,318 @@
+{
+  "id": "quiz-1743022445520",
+  "title": "Learn Python",
+  "description": "Generated from text input",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What is Python used for, according to the text?",
+      "options": [
+        "Creating web applications",
+        "Learning by examples",
+        "Editing Python code",
+        "Handling files"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 2,
+      "question": "What is the purpose of the 'Try it Yourself' editor in the Python tutorial?",
+      "options": [
+        "To edit Python code",
+        "To create web applications",
+        "To track progress",
+        "To access databases"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 3,
+      "question": "What can you learn in the Python File Handling section?",
+      "options": [
+        "How to open, read, write, and delete files",
+        "How to create web applications",
+        "How to learn by examples",
+        "How to track progress"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 4,
+      "question": "What is the purpose of the My Learning program in the text?",
+      "options": [
+        "To track progress with the tutorial",
+        "To edit Python code",
+        "To access databases",
+        "To learn by examples"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": 5,
+      "question": "What can you find in the Python Reference section of the tutorial?",
+      "options": [
+        "Complete function and method references",
+        "Exercises to check your knowledge",
+        "Python examples",
+        "Python quiz"
+      ],
+      "correctAnswer": 0
+    }
+  ],
+  "createdAt": "2025-03-26T20:54:05.520Z",
+  "thumbnail": "https://picsum.photos/seed/1743022445520/400/300",
+  "progress": {
+    "user-1743065512995": [
+      {
+        "score": 60,
+        "date": "2025-03-27T09:37:55.123Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 0,
+            "isCorrect": true
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 0,
+            "isCorrect": true
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 0,
+        "date": "2025-03-27T10:23:21.276Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 0,
+        "date": "2025-03-27T10:26:47.926Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 0,
+        "date": "2025-03-27T10:37:49.815Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 20,
+        "date": "2025-03-27T10:52:49.033Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 0,
+        "date": "2025-03-27T11:21:17.473Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          }
+        ]
+      }
+    ],
+    "user-1744386069040-tbmosvy": [
+      {
+        "score": 0,
+        "date": "2025-04-11T16:03:10.169Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 20,
+        "date": "2025-04-11T17:41:38.206Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          }
+        ]
+      }
+    ]
+  }
+}

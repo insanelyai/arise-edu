@@ -1,0 +1,287 @@
+{
+  "id": "quiz-1743064736334",
+  "title": "se",
+  "description": "Generated from software_engineering_basics.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which of these is NOT a phase in the Software Development Life Cycle (SDLC)?",
+      "options": [
+        "Requirement Analysis",
+        "Design",
+        "Compilation",
+        "Testing"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 2,
+      "question": "What kind of software is usually built using the Waterfall Model?",
+      "options": [
+        "Web applications",
+        "Games",
+        "System software",
+        "Projects with well-defined requirements"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": 3,
+      "question": "Which of the following is NOT a benefit of using version control systems like Git?",
+      "options": [
+        "Tracking code changes",
+        "Collaboration",
+        "Slower development process",
+        "Easier debugging"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": 4,
+      "question": "What is the main goal of Modularity in Software Engineering?",
+      "options": [
+        "Making software difficult to maintain",
+        "Breaking software into smaller parts",
+        "Limiting software's ability to scale",
+        "Making software more vulnerable"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": 5,
+      "question": "Which of the following best describes a Software Tester's role in Software Engineering?",
+      "options": [
+        "Building applications",
+        "Testing software quality",
+        "Managing deployment and infrastructure",
+        "Analyzing and designing software solutions"
+      ],
+      "correctAnswer": 1
+    }
+  ],
+  "createdAt": "2025-03-27T08:38:56.334Z",
+  "thumbnail": "https://picsum.photos/seed/1743064736334/400/300",
+  "progress": {
+    "user-1743065512995": [
+      {
+        "score": 40,
+        "date": "2025-03-27T09:07:53.648Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "score": 60,
+        "date": "2025-03-27T09:15:24.296Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "score": 20,
+        "date": "2025-03-27T09:21:51.529Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 3,
+            "isCorrect": true
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          }
+        ]
+      },
+      {
+        "score": 100,
+        "date": "2025-03-27T09:23:12.569Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 3,
+            "isCorrect": true
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "score": 60,
+        "date": "2025-03-27T10:15:38.948Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 0,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          }
+        ]
+      },
+      {
+        "score": 60,
+        "date": "2025-03-27T10:21:41.690Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 1,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 2,
+            "isCorrect": false
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 2,
+            "isCorrect": true
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 1,
+            "isCorrect": true
+          }
+        ]
+      }
+    ],
+    "user-1744386069040-tbmosvy": [
+      {
+        "score": 20,
+        "date": "2025-04-11T16:02:41.653Z",
+        "answers": [
+          {
+            "questionId": 1,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 2,
+            "selectedAnswer": 3,
+            "isCorrect": true
+          },
+          {
+            "questionId": 3,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 4,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          },
+          {
+            "questionId": 5,
+            "selectedAnswer": 3,
+            "isCorrect": false
+          }
+        ]
+      }
+    ]
+  }
+}

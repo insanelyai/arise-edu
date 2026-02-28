@@ -1,0 +1,529 @@
+{
+  "title": "Learn Python Learning Path",
+  "experience": "beginner",
+  "timeEstimate": "6-8 months",
+  "overview": "A practical beginner roadmap to learn Learn Python, focusing on essential concepts and resources.",
+  "stages": [
+    {
+      "name": "Fundamentals",
+      "description": "Understanding basic concepts and principles",
+      "skills": [
+        "Basic Concepts",
+        "Key Principles",
+        "Terminology",
+        "Core Theories",
+        "Basic Tools",
+        "Setup & Installation"
+      ],
+      "duration": "2-3 weeks",
+      "resources": [
+        {
+          "name": "Learn Python Basics Tutorial",
+          "type": "video"
+        },
+        {
+          "name": "Learn Python Fundamentals Guide",
+          "type": "article"
+        },
+        {
+          "name": "Learn Python Practice Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "Learn Python Getting Started Guide",
+          "type": "book"
+        }
+      ]
+    },
+    {
+      "name": "Core Concepts",
+      "description": "Mastering essential principles and theories",
+      "skills": [
+        "Core Theories",
+        "Basic Applications",
+        "Problem Solving",
+        "Analysis",
+        "Data Structures",
+        "Basic Algorithms"
+      ],
+      "duration": "2-3 weeks",
+      "resources": [
+        {
+          "name": "Learn Python Core Course",
+          "type": "course"
+        },
+        {
+          "name": "Learn Python Theory Guide",
+          "type": "article"
+        },
+        {
+          "name": "Learn Python Core Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "Learn Python Practice Problems",
+          "type": "exercise"
+        }
+      ]
+    },
+    {
+      "name": "Advanced Concepts",
+      "description": "Exploring complex topics and advanced theories",
+      "skills": [
+        "Advanced Topics",
+        "Complex Applications",
+        "Best Practices",
+        "Problem Solving",
+        "Algorithms",
+        "Design Patterns"
+      ],
+      "duration": "3-4 weeks",
+      "resources": [
+        {
+          "name": "Learn Python Advanced Course",
+          "type": "course"
+        },
+        {
+          "name": "Learn Python Case Studies",
+          "type": "article"
+        },
+        {
+          "name": "Learn Python Advanced Exercises",
+          "type": "exercise"
+        },
+        {
+          "name": "Learn Python Advanced Tutorials",
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "name": "Practical Application",
+      "description": "Applying knowledge in real-world scenarios",
+      "skills": [
+        "Project Work",
+        "Case Studies",
+        "Hands-on Practice",
+        "Industry Best Practices",
+        "Debugging",
+        "Testing"
+      ],
+      "duration": "3-4 weeks",
+      "resources": [
+        {
+          "name": "Learn Python Project Guide",
+          "type": "book"
+        },
+        {
+          "name": "Learn Python Industry Examples",
+          "type": "article"
+        },
+        {
+          "name": "Learn Python Final Project",
+          "type": "course"
+        },
+        {
+          "name": "Learn Python Practice Projects",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Advanced Applications",
+      "description": "Working on complex real-world applications",
+      "skills": [
+        "Complex Projects",
+        "System Design",
+        "Architecture",
+        "Integration",
+        "Performance Optimization",
+        "Security"
+      ],
+      "duration": "4-5 weeks",
+      "resources": [
+        {
+          "name": "Learn Python Advanced Projects",
+          "type": "course"
+        },
+        {
+          "name": "Learn Python System Design Guide",
+          "type": "book"
+        },
+        {
+          "name": "Learn Python Advanced Case Studies",
+          "type": "article"
+        },
+        {
+          "name": "Learn Python Enterprise Applications",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Specialization",
+      "description": "Focusing on specific areas of expertise",
+      "skills": [
+        "Specialized Knowledge",
+        "Niche Applications",
+        "Industry Focus",
+        "Advanced Techniques",
+        "Domain Expertise",
+        "Custom Solutions"
+      ],
+      "duration": "4-5 weeks",
+      "resources": [
+        {
+          "name": "Learn Python Specialization Course",
+          "type": "course"
+        },
+        {
+          "name": "Learn Python Industry Guide",
+          "type": "book"
+        },
+        {
+          "name": "Learn Python Specialized Projects",
+          "type": "course"
+        },
+        {
+          "name": "Learn Python Domain-Specific Training",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Expert Level",
+      "description": "Achieving mastery in advanced techniques",
+      "skills": [
+        "Expert Knowledge",
+        "Advanced Methodologies",
+        "Innovation",
+        "Leadership",
+        "Mentoring",
+        "Architecture Design"
+      ],
+      "duration": "5-6 weeks",
+      "resources": [
+        {
+          "name": "Learn Python Expert Course",
+          "type": "course"
+        },
+        {
+          "name": "Learn Python Advanced Research",
+          "type": "article"
+        },
+        {
+          "name": "Learn Python Expert Workshops",
+          "type": "course"
+        },
+        {
+          "name": "Learn Python Master Class",
+          "type": "course"
+        }
+      ]
+    },
+    {
+      "name": "Research & Innovation",
+      "description": "Exploring cutting-edge developments and research",
+      "skills": [
+        "Research Methods",
+        "Innovation",
+        "Future Trends",
+        "Emerging Technologies",
+        "Publication",
+        "Patent Development"
+      ],
+      "duration": "5-6 weeks",
+      "resources": [
+        {
+          "name": "Learn Python Research Methods",
+          "type": "course"
+        },
+        {
+          "name": "Learn Python Innovation Guide",
+          "type": "book"
+        },
+        {
+          "name": "Learn Python Research Projects",
+          "type": "course"
+        },
+        {
+          "name": "Learn Python Future Trends",
+          "type": "course"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "name": "Learn Python Fundamentals Course",
+      "type": "course"
+    },
+    {
+      "name": "Learn Python Practice Exercises",
+      "type": "exercise"
+    },
+    {
+      "name": "Learn Python Study Guide",
+      "type": "book"
+    },
+    {
+      "name": "Learn Python Video Tutorials",
+      "type": "video"
+    },
+    {
+      "name": "Learn Python Community Forum",
+      "type": "community"
+    },
+    {
+      "name": "Learn Python Research Papers",
+      "type": "article"
+    },
+    {
+      "name": "Learn Python Expert Interviews",
+      "type": "video"
+    },
+    {
+      "name": "Learn Python Industry Reports",
+      "type": "article"
+    },
+    {
+      "name": "Learn Python Code Examples",
+      "type": "exercise"
+    },
+    {
+      "name": "Learn Python Best Practices Guide",
+      "type": "book"
+    }
+  ],
+  "proTips": [
+    "Practice regularly by building small projects",
+    "Join communities for help and support",
+    "Experiment with different resources and find what works best for you",
+    "Track your progress and celebrate milestones",
+    "Share your learning journey with others",
+    "Review and revise concepts regularly",
+    "Build a portfolio of projects",
+    "Network with other learners and experts"
+  ],
+  "id": "learn-python-learning-path-1743072778391",
+  "userId": "user-1743065512995",
+  "createdAt": "2025-03-27T10:52:58.391Z",
+  "progress": [
+    {
+      "stageId": "fundamentals",
+      "stageName": "Fundamentals",
+      "completed": true,
+      "resources": [
+        {
+          "resourceId": "learn-python-basics-tutorial",
+          "resourceName": "Learn Python Basics Tutorial",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-fundamentals-guide",
+          "resourceName": "Learn Python Fundamentals Guide",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-practice-exercises",
+          "resourceName": "Learn Python Practice Exercises",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-getting-started-guide",
+          "resourceName": "Learn Python Getting Started Guide",
+          "completed": true
+        }
+      ]
+    },
+    {
+      "stageId": "core-concepts",
+      "stageName": "Core Concepts",
+      "completed": true,
+      "resources": [
+        {
+          "resourceId": "learn-python-core-course",
+          "resourceName": "Learn Python Core Course",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-theory-guide",
+          "resourceName": "Learn Python Theory Guide",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-core-exercises",
+          "resourceName": "Learn Python Core Exercises",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-practice-problems",
+          "resourceName": "Learn Python Practice Problems",
+          "completed": true
+        }
+      ]
+    },
+    {
+      "stageId": "advanced-concepts",
+      "stageName": "Advanced Concepts",
+      "completed": true,
+      "resources": [
+        {
+          "resourceId": "learn-python-advanced-course",
+          "resourceName": "Learn Python Advanced Course",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-case-studies",
+          "resourceName": "Learn Python Case Studies",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-advanced-exercises",
+          "resourceName": "Learn Python Advanced Exercises",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-advanced-tutorials",
+          "resourceName": "Learn Python Advanced Tutorials",
+          "completed": true
+        }
+      ]
+    },
+    {
+      "stageId": "practical-application",
+      "stageName": "Practical Application",
+      "completed": true,
+      "resources": [
+        {
+          "resourceId": "learn-python-project-guide",
+          "resourceName": "Learn Python Project Guide",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-industry-examples",
+          "resourceName": "Learn Python Industry Examples",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-final-project",
+          "resourceName": "Learn Python Final Project",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-practice-projects",
+          "resourceName": "Learn Python Practice Projects",
+          "completed": true
+        }
+      ]
+    },
+    {
+      "stageId": "advanced-applications",
+      "stageName": "Advanced Applications",
+      "completed": true,
+      "resources": [
+        {
+          "resourceId": "learn-python-advanced-projects",
+          "resourceName": "Learn Python Advanced Projects",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-system-design-guide",
+          "resourceName": "Learn Python System Design Guide",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-advanced-case-studies",
+          "resourceName": "Learn Python Advanced Case Studies",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-enterprise-applications",
+          "resourceName": "Learn Python Enterprise Applications",
+          "completed": true
+        }
+      ]
+    },
+    {
+      "stageId": "specialization",
+      "stageName": "Specialization",
+      "completed": true,
+      "resources": [
+        {
+          "resourceId": "learn-python-specialization-course",
+          "resourceName": "Learn Python Specialization Course",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-industry-guide",
+          "resourceName": "Learn Python Industry Guide",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-specialized-projects",
+          "resourceName": "Learn Python Specialized Projects",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-domain-specific-training",
+          "resourceName": "Learn Python Domain-Specific Training",
+          "completed": true
+        }
+      ]
+    },
+    {
+      "stageId": "expert-level",
+      "stageName": "Expert Level",
+      "completed": true,
+      "resources": [
+        {
+          "resourceId": "learn-python-expert-course",
+          "resourceName": "Learn Python Expert Course",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-advanced-research",
+          "resourceName": "Learn Python Advanced Research",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-expert-workshops",
+          "resourceName": "Learn Python Expert Workshops",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-master-class",
+          "resourceName": "Learn Python Master Class",
+          "completed": true
+        }
+      ]
+    },
+    {
+      "stageId": "research---innovation",
+      "stageName": "Research & Innovation",
+      "completed": true,
+      "resources": [
+        {
+          "resourceId": "learn-python-research-methods",
+          "resourceName": "Learn Python Research Methods",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-innovation-guide",
+          "resourceName": "Learn Python Innovation Guide",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-research-projects",
+          "resourceName": "Learn Python Research Projects",
+          "completed": true
+        },
+        {
+          "resourceId": "learn-python-future-trends",
+          "resourceName": "Learn Python Future Trends",
+          "completed": true
+        }
+      ]
+    }
+  ]
+}
